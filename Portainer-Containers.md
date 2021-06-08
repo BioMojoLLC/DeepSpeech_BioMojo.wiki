@@ -15,7 +15,7 @@ Once in the local group, you can create a container. Before doing so, you need t
 * Under the "Images" tab, copy the tag of the image you wish to use
 * We use the Image Tag: ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
 
-(Note: _The documentation for setting up the Virtual Environment begins with a container using the above Image._)
+(Note: _The documentation for [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) begins with a container using the above Image._)
 
 ## 3. Create a Container
 1. Select "Add Container"
