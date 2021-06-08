@@ -25,22 +25,18 @@ apt install git-all
 First, cd into /workspace
 ```bash
 git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech
-pip3 install deepspeech-gpu
-```
-## 5. Setting up Pip
-First, cd into /workspace
-```bash
 cd DeepSpeech
 pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0
 pip3 install --upgrade -e .
+pip3 install deepspeech-gpu
 ```
-## 6. Tensorflow
+## 5. Tensorflow
 This will install [this Nvidia maintained version of Tensorflow 1.15.4](https://github.com/NVIDIA/tensorflow#install) that works with CUDA 11 and RTX 30 series graphics cards.
 ```bash
 pip3 install nvidia-pyindex
 pip3 install nvidia-tensorflow[horovod]
 ```
-## 7. Getting the DeepSpeech_BioMojo Repository and Git Credentials
+## 6. Getting the DeepSpeech_BioMojo Repository and Git Credentials
 This will get the training data you can use with your models.<br>
 First, cd into /workspace
 ```bash
