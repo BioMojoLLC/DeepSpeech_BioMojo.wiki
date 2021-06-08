@@ -35,4 +35,4 @@ Once in the local group, you can create a container. Before doing so, you need t
     2. Click your container's name, then click the button labeled **Console**
 
 * Make sure the selected **Command** is ```/bin/bash``` and you are good to go! Click **Connect**
-* You should now see the Container's console. See the Wiki page for  to start working!
+* You should now see the Container's console. See [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) to start working!
