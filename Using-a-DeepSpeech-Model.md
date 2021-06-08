@@ -17,6 +17,7 @@ This is just the default DeepSpeech data. You can also run the model using BioMo
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.9.3.tar.gz
 tar xvf audio-0.9.3.tar.gz
 ```
+Audio file 2830-3980-0043.wav contains "experience proves this"
 
 ## 4. Run The Model
 Basic template to run Deep Speech:
@@ -24,7 +25,6 @@ Basic template to run Deep Speech:
 deepspeech --model path/to/model --scorer path/to/scorer --audio path to/WAV/file
 ```
 Using Default model, scorer, and audio file: 
-Audio file 2830-3980-0043.wav contains "experience proves this"
 ```bash
 deepspeech --model deepspeech-0.9.3-models.pbmm --scorer deepspeech-0.9.3-models.scorer --audio audio/2830-3980-0043.wav
 ```
