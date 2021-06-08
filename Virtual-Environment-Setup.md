@@ -26,7 +26,7 @@ pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0
 apt install git-all
 ```
 ## 5. Setting Up DeepSpeech
-- cd into workspace
+First, cd into /workspace
 ```bash
 git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech
 pip3 install deepspeech
@@ -40,7 +40,7 @@ pip3 install nvidia-tensorflow[horovod]
 ```
 ## 7. Setting Up Kenlm
 DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm.<br>
-cd into /workspace
+First, cd into /workspace
 ```bash
 git clone https://github.com/kpu/kenlm
 cd kenlm
@@ -54,7 +54,7 @@ make -j 4
 ```
 ## 8. Getting Training Data
 This will get the training data you can use with your models.<br>
-cd into /workspace
+First, cd into /workspace
 ```bash
 git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
 ```
