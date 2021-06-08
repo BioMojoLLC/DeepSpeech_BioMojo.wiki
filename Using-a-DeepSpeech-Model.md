@@ -16,3 +16,7 @@ This is just the default DeepSpeech data. You can also run the model using BioMo
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.9.3.tar.gz
 tar xvf audio-0.9.3.tar.gz
 ```
+
+## 4. Run The Model
+Basic template to run Deep Speech
+``` deepspeech --model path/to/model --scorer path/to/scorer --audio path to/WAV/file ```
