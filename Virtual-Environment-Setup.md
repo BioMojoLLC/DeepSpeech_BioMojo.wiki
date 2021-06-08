@@ -25,7 +25,6 @@ apt install git-all
 First, cd into /workspace
 ```bash
 git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech
-pip3 install deepspeech
 pip3 install deepspeech-gpu
 ```
 ## 5. Setting up Pip
