@@ -2,7 +2,7 @@
 
 This is a Quick Guide providing a list of steps to get started working in a Containerized Virtual Environment on the Biomojo Server. These are just the steps Jacob and I followed, there are other ways to configure the settings for different purposes. 
 
-## 1. Connecting to the Server
+## 1. Connect to the Server
 The server has a public IP address that is accessible by anyone with an internet connection. All a person has to do to access the server's GUI is plug in the address and port to connect to. 
 
 * In your browser, enter the following address: ```173.95.214.78:9000```
@@ -27,5 +27,8 @@ Once in the local group, you can create a container. Before doing so, you need t
 7. Driver: select json-file
 8. Under **Restart Policy**, select Always
 9. Click **Deploy Container** to finish
+10. Check under the "Containers" tab to see that your container says it's running. 
 
 ## 4. Enter the Console
+There are two ways to enter the console of a container:
+1. Under **Quick Actions** click the **>_** icon
