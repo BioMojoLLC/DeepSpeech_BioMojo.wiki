@@ -26,5 +26,5 @@ deepspeech --model path/to/model --scorer path/to/scorer --audio path to/WAV/fil
 Using Default model, scorer, and audio files: 
 
 ```bash
-deepspeech --model deepspeech-0.9.3-models.pbmm --scorer deepspeech-0.9.3-models.scorer --audio data/Life.wav
+deepspeech --model deepspeech-0.9.3-models.pbmm --scorer deepspeech-0.9.3-models.scorer --audio audio/2830-3980-0043.wav
 ```
