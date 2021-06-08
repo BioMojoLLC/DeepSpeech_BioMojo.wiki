@@ -17,21 +17,23 @@ source $HOME/tmp/deepspeech-train-venv/bin/activate
 ```bash
 deactivate
 ```
-## 3. Setting up Pip
-```bash
-pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0
-pip3 install --upgrade -e .
-```
-## 4. Installing Git
+## 3. Installing Git
 ```bash
 apt install git-all
 ```
-## 5. Setting Up DeepSpeech
+## 4. Setting Up DeepSpeech
 First, cd into /workspace
 ```bash
 git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech
 pip3 install deepspeech
 pip3 install deepspeech-gpu
+```
+## 5. Setting up Pip
+First, cd into /workspace
+```bash
+cd DeepSpeech
+pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0
+pip3 install --upgrade -e .
 ```
 ## 6. Tensorflow
 This will install [this Nvidia maintained version of Tensorflow 1.15.4](https://github.com/NVIDIA/tensorflow#install) that works with CUDA 11 and RTX 30 series graphics cards.
