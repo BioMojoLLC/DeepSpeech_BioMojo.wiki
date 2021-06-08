@@ -1,8 +1,9 @@
 ## 1. Installing Python
 ```bash
 apt-get update
+apt-get install python3
 ```
-- `apt-get install python3`
+- ``
 ## 2. Installing Python Virtual Environment
 You should use this virtual environment when working with DeepSpeech.
 - `apt-get install python3-venv`
