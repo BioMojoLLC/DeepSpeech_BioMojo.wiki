@@ -12,7 +12,7 @@ cd build
 cmake ..
 make -j 4
 ```
-## Generating LM
+## 2. Generating LM
 From /workspace
 ```bash
 cd DeepSpeech/data/lm
@@ -21,7 +21,7 @@ python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . \
   --arpa_order 5 --max_arpa_memory "85%" --arpa_prune "0|0|1" \
   --binary_a_bits 255 --binary_q_bits 8 --binary_type trie
 ```
-## Generating Scorer Package
+## 3. Generating Scorer Package
 From /workspace
 ```bash
 cd DeepSpeech
