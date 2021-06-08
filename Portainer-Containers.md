@@ -5,15 +5,14 @@ This is a Quick Guide providing a list of steps Jacob and I followed to begin ou
 ## 1. Connecting to the Server
 The server has a public IP address that is accessible by anyone with an internet connection. All a person has to do to access the server's GUI is plug in the address and port to connect to. 
 
-* In your browser, enter the following address:
-```173.95.214.78:9000```
-* You will then see the login screen. Enter the login information and proceed. 
-* You will then see the working group called local, click that to enter. You are now ready to set up your own container environment.
+* In your browser, enter the following address: ```173.95.214.78:9000```
+* You will then see the login screen. Enter the login information and proceed
+* You will then see the working group called local, click that to enter. You are now ready to set up your own container environment
 
 ## 2. Images
 Once in the local group, you can create a container. Before doing so, you need to specify the image you want to work with. This can be thought of as the operating system and previously saved environment "state". 
 
-* Under the "Images" tab, copy the tag of the image you wish to use. 
+* Under the "Images" tab, copy the tag of the image you wish to use
 * We use the Image Tag: ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
 
 (Note: _The documentation for setting up the Virtual Environment begins with a container using the above Image._)
@@ -24,6 +23,6 @@ Once in the local group, you can create a container. Before doing so, you need t
 3. Image: Provide the tag for the image you want to use. Jacob and I use ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
 4. In the **Advanced Container Settings**, under **Command & Logging** -> **Command**, enter: ```/bin/bash```
 5. Working Dir: ```/workspace```
-6. Console: tick either TTY, Interactive, or Interactive/TTY. We use Interactive. 
+6. Console: tick either TTY, Interactive, or Interactive/TTY. We use Interactive
 7. Driver: select json-file
-8. Under **Restart Policy**, select **Always**
+8. Under **Restart Policy**, select Always
