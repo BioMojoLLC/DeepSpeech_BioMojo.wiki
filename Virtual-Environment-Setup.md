@@ -52,7 +52,7 @@ cd build
 cmake ..
 make -j 4
 ```
-## 8. Getting Training Data
+## 8. Setting up the DeepSpeech_BioMojo Repository and Git Credentials
 This will get the training data you can use with your models.<br>
 First, cd into /workspace
 ```bash
