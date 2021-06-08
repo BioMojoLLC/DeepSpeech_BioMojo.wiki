@@ -22,4 +22,4 @@ Once in the local group, you can create a container. Before doing so, you need t
 1. Select "Add Container"
 2. Provide a descriptive name for the work you will do within the container
 3. Image: Provide the tag for the image you want to use. Jacob and I use ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
-4. 
+4. In the **Advanced Settings** Section, for **Command & Logging** -> **Command** -> enter: ```/bin/bash```
