@@ -44,6 +44,10 @@ python3
 import shutil
 shutil.unpack_archive("deepspeech-0.9.3-checkpoint.tar.gz", "deepspeech-0.9.3-checkpoint")
 quit()
+```
+
+Cleanup
+```bash
 mv deepspeech-0.9.3-checkpoint/deepspeech-0.9.3-checkpoint/* ./
 rm -r deepspeech-0.9.3-checkpoint
 rm -r deepspeech-0.9.3-checkpoint.tar.gz
