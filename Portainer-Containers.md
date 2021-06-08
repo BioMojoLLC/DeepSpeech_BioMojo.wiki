@@ -35,4 +35,4 @@ Once in the local group, you can create a container. Before doing so, you need t
     2. Click your container's name, then click the button labeled **Console**
 
 * Make sure the selected **Command** is ```/bin/bash``` and you are good to go! Click **Connect**
-* You should now see the Container's console. See the Wiki page for Setting up your Virtual Environment to start working!
+* You should now see the Container's console. See the Wiki page for  to start working!
