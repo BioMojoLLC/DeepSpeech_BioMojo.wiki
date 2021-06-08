@@ -20,7 +20,7 @@ You should use this virtual environment when working with DeepSpeech.
 - `pip3 install deepspeech-gpu`
 ## 6. Tensorflow
 This will install [this Nvidia maintained version of Tensorflow 1.15.4](https://github.com/NVIDIA/tensorflow#install) that works with CUDA 11 and RTX 30 series graphics cards.
-- `pip3 install --user nvidia-pyindex`
+- `pip3 install nvidia-pyindex`
 - `pip3 install nvidia-tensorflow[horovod]`
 ## 7. Setting Up Kenlm
 DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm.
