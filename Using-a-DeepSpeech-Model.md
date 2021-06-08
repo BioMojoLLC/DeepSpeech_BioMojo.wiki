@@ -2,7 +2,7 @@
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page
 
 ## 2. Get a Model/Scorer
-If you are running your own model or your own scorer, you can skip this step. In this documentation example we get the default Model and Scorer.
+If you are running your own model or your own scorer, you can skip this step. In this documentation example we get the DeepSpeech's default Model and Scorer.
 
 ```bash
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm
