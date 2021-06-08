@@ -19,7 +19,7 @@ apt install wget
 cd DeepSpeech/data/lm/
 wget http://www.openslr.org/resources/11/librispeech-lm-norm.txt.gz
 ```
-3. Setting up taskcluster
+## 3. Setting up taskcluster
 from /workspace
 ```bash
 cd DeepSpeech
