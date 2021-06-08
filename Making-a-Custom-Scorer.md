@@ -13,20 +13,20 @@ cmake ..
 make -j 4
 ```
 ## 2. Getting Text Document
-from /workspace
+First, cd into /workspace
 ```bash
 apt install wget
 cd DeepSpeech/data/lm/
 wget http://www.openslr.org/resources/11/librispeech-lm-norm.txt.gz
 ```
 ## 3. Setting up taskcluster
-from /workspace
+First, cd into /workspace
 ```bash
 cd DeepSpeech
 python3 util/taskcluster.py --target .
 ```
 ## 4. Generating Vocab list
-From /workspace
+First, cd into /workspace
 ```bash
 pip3 install progressbar
 cd DeepSpeech/data/lm
@@ -36,7 +36,7 @@ python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . \
   --binary_a_bits 255 --binary_q_bits 8 --binary_type trie
 ```
 ## 5. Generating Scorer Package
-From /workspace
+First, cd into /workspace
 ```bash
 cd DeepSpeech
 ./generate_scorer_package --alphabet data/alphabet.txt --lm data/lm/lm.binary --vocab data/lm/vocab-500000.txt \
