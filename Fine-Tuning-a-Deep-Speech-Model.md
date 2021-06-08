@@ -5,12 +5,17 @@ This documentation shows how to tune a pre-trained model. The example here will 
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page
 
 ## 2. Audio Files
-Get DeepSpeech's .wav files. save them in an audio folder:
+This will get DeepSpeech's .wav files and save them in an audio folder.
 
 cd into /workspace
 ```bash
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.9.3.tar.gz
 tar xvf audio-0.9.3.tar.gz
+```
+
+You should already have the BioMojo tuning data from the Environment Setup. 
+```bash
+cat Biomojo_DeepSpeech/data/bm.csv
 ```
 
 ## 3. Model and Scorer
@@ -21,3 +26,26 @@ cd into /DeepSpeech
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.scorer
 ```
+
+## 4. Checkpoint Data
+
+Set up the directories
+```bash 
+mkdir DeepSpeech/load_checkpoints
+mkdir DeepSpeech/exports
+mkdir DeepSpeech/fine_tuning_checkpoints
+```
+
+Get and unpack checkpoint data
+```bash
+cd DeepSpeech/load_checkpoints
+curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-checkpoint.tar.gz
+python3
+import shutil
+shutil.unpack_archive("deepspeech-0.9.3-checkpoint.tar.gz", "deepspeech-0.9.3-checkpoint")
+quit()
+mv deepspeech-0.9.3-checkpoint/deepspeech-0.9.3-checkpoint/* ./
+rm -r deepspeech-0.9.3-checkpoint
+rm -r deepspeech-0.9.3-checkpoint.tar.gz
+```
+
