@@ -11,4 +11,7 @@ The server has a public IP address that is accessible by anyone with an internet
 * You will then see the working group called local, click that to enter. You are now ready to set up your own container environment.
 
 ## 1. Images
+Once in the local group, you can create a container. Before doing so, you need to specify the image you want to work with. This can be thought of as the operating system and previously saved environment "state". 
 
+* Under the "Images" tab, copy the tag of the image you wish to use. 
+* Jacob and I use the Image tag: ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
