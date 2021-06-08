@@ -18,5 +18,12 @@ tar xvf audio-0.9.3.tar.gz
 ```
 
 ## 4. Run The Model
-Basic template to run Deep Speech
-``` deepspeech --model path/to/model --scorer path/to/scorer --audio path to/WAV/file ```
+Basic template to run Deep Speech:
+```bash
+deepspeech --model path/to/model --scorer path/to/scorer --audio path to/WAV/file
+```
+Using Default model, scorer, and audio files: 
+
+```bash
+deepspeech --model deepspeech-0.9.3-models.pbmm --scorer deepspeech-0.9.3-models.scorer --audio data/Life.wav
+```
