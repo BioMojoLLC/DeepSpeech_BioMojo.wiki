@@ -20,6 +20,7 @@ deactivate
 ## 3. Setting up Pip
 ```bash
 pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0
+pip3 install --upgrade -e .
 ```
 ## 4. Installing Git
 ```bash
