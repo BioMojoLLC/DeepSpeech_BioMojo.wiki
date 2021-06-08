@@ -74,3 +74,8 @@ python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memm
 
 convert_graphdef_memmapped_format --in_graph=/exports/output_graph.pb --out_graph=/exports/output_graph.pbmm
 ```
+
+### Run it!
+```bash
+deepspeech --model exports/output_graph.pbmm --audio audio/2830-3980-0043.wav
+```
