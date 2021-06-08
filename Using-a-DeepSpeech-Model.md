@@ -23,8 +23,8 @@ Basic template to run Deep Speech:
 ```bash
 deepspeech --model path/to/model --scorer path/to/scorer --audio path to/WAV/file
 ```
-Using Default model, scorer, and audio files: 
-
+Using Default model, scorer, and audio file: 
+Audio file 2830-3980-0043.wav contains "experience proves this"
 ```bash
 deepspeech --model deepspeech-0.9.3-models.pbmm --scorer deepspeech-0.9.3-models.scorer --audio audio/2830-3980-0043.wav
 ```
