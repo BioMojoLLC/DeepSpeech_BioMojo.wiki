@@ -12,3 +12,19 @@ cd build
 cmake ..
 make -j 4
 ```
+## Generating LM
+From /workspace
+```bash
+cd DeepSpeech/data/lm
+python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . \
+  --top_k 500000 --kenlm_bins ../../../kenlm/build/bin/ \
+  --arpa_order 5 --max_arpa_memory "85%" --arpa_prune "0|0|1" \
+  --binary_a_bits 255 --binary_q_bits 8 --binary_type trie
+```
+## Generating Scorer Package
+From /workspace
+```bash
+cd DeepSpeech
+./generate_scorer_package --alphabet data/alphabet.txt --lm data/lm/lm.binary --vocab data/lm/vocab-500000.txt \
+  --package kenlm.scorer --default_alpha 0.931289039105002 --default_beta 1.1834137581510284
+```
