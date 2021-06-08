@@ -14,6 +14,6 @@ The server has a public IP address that is accessible by anyone with an internet
 Once in the local group, you can create a container. Before doing so, you need to specify the image you want to work with. This can be thought of as the operating system and previously saved environment "state". 
 
 * Under the "Images" tab, copy the tag of the image you wish to use. 
-* Jacob and I use the Image tag: ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
+* We use the Image tag: ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
 
 (Note: _The documentation for setting up the Virtual Environment begins with a container using the above Image._)
