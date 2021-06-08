@@ -19,6 +19,7 @@ Once in the local group, you can create a container. Before doing so, you need t
 (Note: _The documentation for setting up the Virtual Environment begins with a container using the above Image._)
 
 ## 3. Create a Container
-a. fff
-b. gg
-c. gg
+1. Select "Add Container"
+2. Provide a descriptive name for the work you will do within the container
+3. Image: Provide the tag for the image you want to use. Jacob and I use ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
+4. 
