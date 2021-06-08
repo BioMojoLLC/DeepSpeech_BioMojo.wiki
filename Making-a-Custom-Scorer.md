@@ -19,7 +19,7 @@ apt install wget
 cd DeepSpeech/data/lm/
 wget http://www.openslr.org/resources/11/librispeech-lm-norm.txt.gz
 ```
-## 3. Setting up taskcluster
+## 3. Using taskcluster.py to Set Up the Scorer Generation Files
 First, cd into /workspace
 ```bash
 cd DeepSpeech
