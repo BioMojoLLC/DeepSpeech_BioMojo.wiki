@@ -28,7 +28,6 @@ python3 util/taskcluster.py --target .
 ## 4. Generating Vocab list
 First, cd into /workspace
 ```bash
-pip3 install progressbar
 cd DeepSpeech/data/lm
 python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . \
   --top_k 500000 --kenlm_bins ../../../kenlm/build/bin/ \
