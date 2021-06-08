@@ -9,7 +9,7 @@ You should use this virtual environment when working with DeepSpeech.
 apt-get install python3-venv
 python3 -m venv $HOME/tmp/deepspeech-train-venv
 ```
-### Connect to Python Virtual Environment
+### Connecting to Python Virtual Environment
 ```bash
 source $HOME/tmp/deepspeech-train-venv/bin/activate
 ```
