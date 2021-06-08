@@ -31,4 +31,4 @@ Once in the local group, you can create a container. Before doing so, you need t
 
 ## 4. Enter the Console
 There are two ways to enter the console of a container:
-1. Under **Quick Actions** click the >_ icon
+1. Under **Quick Actions** click the ```>_``` icon
