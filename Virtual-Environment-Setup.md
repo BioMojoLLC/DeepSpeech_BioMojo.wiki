@@ -38,7 +38,7 @@ This will install [this Nvidia maintained version of Tensorflow 1.15.4](https://
 pip3 install nvidia-pyindex
 pip3 install nvidia-tensorflow[horovod]
 ```
-## 8. Getting the DeepSpeech_BioMojo Repository and Git Credentials
+## 7. Getting the DeepSpeech_BioMojo Repository and Git Credentials
 This will get the training data you can use with your models.<br>
 First, cd into /workspace
 ```bash
