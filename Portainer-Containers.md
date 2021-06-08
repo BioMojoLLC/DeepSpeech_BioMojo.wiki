@@ -1,6 +1,6 @@
 # Overview
 
-This is a Quick Guide providing a list of steps Jacob and I followed to begin our DeepSpeech work on the Biomojo Server and construct our working containers. We chose to do our individual DeepSpeech work within containers so that neither person's actions in the environment can impact the other's work.
+This is a Quick Guide providing a list of steps to get started working in a Containerized Virtual Environment on the Biomojo Server. These are just the steps Jacob and I followed, there are other ways to configure the settings for different purposes. 
 
 ## 1. Connecting to the Server
 The server has a public IP address that is accessible by anyone with an internet connection. All a person has to do to access the server's GUI is plug in the address and port to connect to. 
@@ -26,3 +26,6 @@ Once in the local group, you can create a container. Before doing so, you need t
 6. Console: tick either TTY, Interactive, or Interactive/TTY. We use Interactive
 7. Driver: select json-file
 8. Under **Restart Policy**, select Always
+9. Click **Deploy Container** to finish
+
+## 4. Enter the Console
