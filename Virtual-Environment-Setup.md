@@ -1,7 +1,7 @@
 ## 1. Installing Python Virtual Environment
 You should use this virtual environment when working with DeepSpeech. This should be done before any of the other steps and you should be in this environment throughout the setup process.
 ```bash
-apt-get upgrade
+apt-get update
 apt-get install python3-venv
 python3 -m venv $HOME/tmp/deepspeech-train-venv
 ```
