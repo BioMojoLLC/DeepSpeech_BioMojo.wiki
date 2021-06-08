@@ -71,4 +71,6 @@ sh bin/tuning.sh
 ### Create a mmap-able model for inference
 ```bash
 python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memmapped_format --branch r1.15 --target .
+
+convert_graphdef_memmapped_format --in_graph=/exports/output_graph.pb --out_graph=/exports/output_graph.pbmm
 ```
