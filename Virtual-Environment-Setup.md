@@ -4,7 +4,7 @@ apt-get update
 apt-get install python3
 ```
 ## 2. Installing Python Virtual Environment
-You should use this virtual environment when working with DeepSpeech.
+You should use this virtual environment when working with DeepSpeech. This should be done before any of the other steps and you should be in this environment throughout the setup process.
 ```bash
 apt-get install python3-venv
 python3 -m venv $HOME/tmp/deepspeech-train-venv
@@ -57,4 +57,7 @@ This will get the training data you can use with your models.<br>
 First, cd into /workspace
 ```bash
 git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
+git config --global credential.helper cache
+git config --global user.email "your.email@biomojo.com"
+git config --global user.name "Your Name"
 ```
