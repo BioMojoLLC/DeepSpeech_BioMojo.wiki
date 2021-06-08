@@ -24,7 +24,7 @@ This will install [this Nvidia maintained version of Tensorflow 1.15.4](https://
 - `pip3 install nvidia-tensorflow[horovod]`
 ## 7. Setting Up Kenlm
 DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm.
-- `cd into workspace`
+- cd into workspace
 - `git clone https://github.com/kpu/kenlm`
 - `cd kenlm`
 - `mkdir -p build`
