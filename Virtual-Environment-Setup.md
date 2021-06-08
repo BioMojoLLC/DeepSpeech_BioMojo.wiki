@@ -14,6 +14,7 @@ You should use this virtual environment when working with DeepSpeech.
 ## 4. Installing Git
 - `apt install git-all`
 ## 5. Setting Up DeepSpeech
+- cd into workspace
 - `git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech`
 - `pip3 install deepspeech`
 - `pip3 install deepspeech-gpu`
