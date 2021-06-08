@@ -39,8 +39,8 @@ pip3 install nvidia-pyindex
 pip3 install nvidia-tensorflow[horovod]
 ```
 ## 7. Setting Up Kenlm
-DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm.
-- cd into workspace
+DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm.<br>
+cd into /workspace
 ```bash
 git clone https://github.com/kpu/kenlm
 cd kenlm
@@ -53,8 +53,8 @@ cmake ..
 make -j 4
 ```
 ## 8. Getting Training Data
-This will get the training data you can use with your models.
-- cd into workspace
+This will get the training data you can use with your models.<br>
+cd into /workspace
 ```bash
 git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
 ```
