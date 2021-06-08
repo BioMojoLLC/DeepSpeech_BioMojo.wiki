@@ -1,10 +1,16 @@
 ## 1. Environment Setup
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page
 
-## 2. Get the Default Model and Data
-If you are running your own model or your own scorer, you can skip this step
+## 2. Get a Model/Scorer
+If you are running your own model or your own scorer, you can skip this step. In this documentation example we get the default Model and Scorer.
+
 ```wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm```
 
 ```wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.scorer```
 
-``````
+## 3. Get Testing Data
+This is just the default DeepSpeech data. You can also run the model using BioMojo's audio files. 
+
+```curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.9.3.tar.gz```
+
+```tar xvf audio-0.9.3.tar.gz```
