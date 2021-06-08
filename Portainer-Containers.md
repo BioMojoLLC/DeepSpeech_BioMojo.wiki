@@ -26,4 +26,4 @@ Once in the local group, you can create a container. Before doing so, you need t
 5. Working Dir: ```/workspace```
 6. Console: tick either TTY, Interactive, or Interactive/TTY. We use Interactive. 
 7. Driver: select json-file
-8. Under **Restart Policy**, select: Always
+8. Under **Restart Policy**, select **Always**
