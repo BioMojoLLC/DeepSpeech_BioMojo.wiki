@@ -4,7 +4,7 @@ This documentation shows how to tune a pre-trained model. The example here will 
 ## 1. Environment Setup
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page
 
-## 2. Audio Files
+## 2. Tuning Data and Scripts
 This will get DeepSpeech's .wav files and save them in an audio folder.
 
 cd into /workspace
@@ -13,8 +13,14 @@ curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.
 tar xvf audio-0.9.3.tar.gz
 ```
 
-You should already have the BioMojo tuning data from the Environment Setup. 
+Load Biomojo's scripts and audio files into DeepSpeech and mark the script as executable
 ```bash
+cd DeepSpeech
+mkdir data/bm_test
+cp ../DeepSpeech_BioMojo/data/* data/bm_test
+cp ../DeepSpeech_BioMojo/scripts/tuning.sh bin
+chmod u+x bin/tuning.sh
+cat Biomojo_DeepSpeech/bin/tuning.sh
 cat Biomojo_DeepSpeech/data/bm.csv
 ```
 
@@ -53,3 +59,16 @@ rm -r deepspeech-0.9.3-checkpoint
 rm -r deepspeech-0.9.3-checkpoint.tar.gz
 ```
 
+## 5. Tune the model
+
+This is going to take a few minutes
+```bash
+sh bin/tuning.sh
+```
+
+## 6. Run the fine-tuned model
+
+### Create a mmap-able model for inference
+```bash
+python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memmapped_format --branch r1.15 --target .
+```
