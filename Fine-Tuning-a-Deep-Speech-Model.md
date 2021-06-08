@@ -20,8 +20,8 @@ mkdir data/bm_test
 cp ../DeepSpeech_BioMojo/data/* data/bm_test
 cp ../DeepSpeech_BioMojo/scripts/tuning.sh bin
 chmod u+x bin/tuning.sh
-cat Biomojo_DeepSpeech/bin/tuning.sh
-cat Biomojo_DeepSpeech/data/bm.csv
+cat bin/tuning.sh
+cat data/bm_test/bm.csv
 ```
 
 ## 3. Model and Scorer
@@ -35,16 +35,16 @@ wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0
 
 ## 4. Checkpoint Data
 
-Set up the directories
+Set up the directories in DeepSpeech
 ```bash 
-mkdir DeepSpeech/load_checkpoints
-mkdir DeepSpeech/exports
-mkdir DeepSpeech/fine_tuning_checkpoints
+mkdir load_checkpoints
+mkdir exports
+mkdir fine_tuning_checkpoints
 ```
 
 Get and unpack checkpoint data
 ```bash
-cd DeepSpeech/load_checkpoints
+cd load_checkpoints
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-checkpoint.tar.gz
 python3
 import shutil
@@ -61,7 +61,8 @@ rm -r deepspeech-0.9.3-checkpoint.tar.gz
 
 ## 5. Tune the model
 
-This is going to take a few minutes
+**Run from the DeepSpeech directory**. 
+This is going to take a few minutes.
 ```bash
 sh bin/tuning.sh
 ```
