@@ -15,6 +15,7 @@ make -j 4
 ## 2. Getting Text Document
 from /workspace
 ```bash
+apt install wget
 cd DeepSpeech/data/lm/
 wget http://www.openslr.org/resources/11/librispeech-lm-norm.txt.gz
 ```
