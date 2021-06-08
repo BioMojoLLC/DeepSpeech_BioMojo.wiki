@@ -1,24 +1,24 @@
-## Installing Python
+## 1. Installing Python
 - `apt-get update`
 - `apt-get install python3`
-## Installing Python Virtual Environment
+## 2. Installing Python Virtual Environment
 - `apt-get install python3-venv`
 - `python3 -m venv $HOME/tmp/deepspeech-train-venv`
 ### Connect to Python Virtual Environment
 - `source $HOME/tmp/deepspeech-train-venv/bin/activate`
-## Setting up Pip
+## 3. Setting up Pip
 - `pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0`
-## Installing Git
+## 4. Installing Git
 - `apt install git-all`
-## Setting Up DeepSpeech
+## 5. Setting Up DeepSpeech
 - `git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech`
 - `pip3 install deepspeech`
 - `pip3 install deepspeech-gpu`
-## Tensorflow
+## 6. Tensorflow
 - This will install [this Nvidia maintained version of Tensorflow 1.15.4](https://github.com/NVIDIA/tensorflow#install) that works with CUDA 11 and RTX 30 series graphics cards.
 - `pip3 install --user nvidia-pyindex`
 - `pip3 install nvidia-tensorflow[horovod]`
-## Setting Up Kenlm
+## 7. Setting Up Kenlm
 - `cd into workspace`
 - `git clone https://github.com/kpu/kenlm`
 - `cd kenlm`
@@ -29,6 +29,6 @@
 - `cd build`
 - `cmake ..`
 - `make -j 4`
-## Getting Training Data
+## 8. Getting Training Data
 - cd into workspace
 - `git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo`
