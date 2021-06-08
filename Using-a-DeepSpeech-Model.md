@@ -5,6 +5,7 @@ If you have not already, make sure you follow the steps provided on the [Virtual
 If you are running your own model or your own scorer, you can skip this step. In this documentation example we get the DeepSpeech's default Model and Scorer.
 
 ```bash
+apt install wget
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.scorer
 ```
