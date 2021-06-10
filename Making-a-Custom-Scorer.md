@@ -27,6 +27,10 @@ python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . \
   --arpa_order 5 --max_arpa_memory "85%" --arpa_prune "0|0|1" \
   --binary_a_bits 255 --binary_q_bits 8 --binary_type trie
 ```
+You may run into an issue using generate_lm.py with custom .txt or .txt.gz files. For me the error was `TypeError: 'module' object is not callable`. The solution that worked for me was to install progressbar2 with
+```bash
+pip3 install progressbar2
+```
 ## 4. Generating Scorer Package
 First, cd into /workspace
 ```bash
