@@ -46,10 +46,7 @@ Get and unpack checkpoint data
 ```bash
 cd load_checkpoints
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-checkpoint.tar.gz
-python3
-import shutil
-shutil.unpack_archive("deepspeech-0.9.3-checkpoint.tar.gz", "deepspeech-0.9.3-checkpoint")
-quit()
+tar -xvf deepspeech-0.9.3-checkpoint.tar.gz
 ```
 
 Cleanup
