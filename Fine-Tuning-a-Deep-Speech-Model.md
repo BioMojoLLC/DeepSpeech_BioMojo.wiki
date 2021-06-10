@@ -51,7 +51,7 @@ tar -xvf deepspeech-0.9.3-checkpoint.tar.gz
 
 Cleanup
 ```bash
-mv deepspeech-0.9.3-checkpoint/deepspeech-0.9.3-checkpoint/* ./
+mv deepspeech-0.9.3-checkpoint/* .
 rm -r deepspeech-0.9.3-checkpoint
 rm -r deepspeech-0.9.3-checkpoint.tar.gz
 ```
