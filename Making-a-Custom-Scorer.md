@@ -41,5 +41,5 @@ This will create a scorer package called kenlm.scorer in /workspace/DeepSpeech/d
 First, cd into /workspace
 ```bash
 cd DeepSpeech/data/lm
-deepspeech --model path/to/model.pbmm --scorer data/lm/kenlm.scorer --audio path/to/audio_fie.wav
+deepspeech --model path/to/model.pbmm --scorer data/lm/kenlm.scorer --audio path/to/audio_file.wav
 ```
