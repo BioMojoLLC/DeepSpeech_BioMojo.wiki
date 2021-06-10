@@ -9,18 +9,10 @@ The server has a public IP address that is accessible by anyone with an internet
 * You will then see the login screen. Enter the login information and proceed
 * You will then see the working group called local, click that to enter. You are now ready to set up your own container environment
 
-## 2. Images
-Once in the local group, you can create a container. Before doing so, you need to specify the image you want to work with. This can be thought of as the operating system and previously saved environment "state". 
-
-* Under the "Images" tab, copy the tag of the image you wish to use
-* We use the Image Tag: ``` nvcr.io/nvidia/digits:20.10-tensorflow-py3 ```
-
-(Note: _The documentation for [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) begins with a container using the above Image._)
-
-## 3. Create a Container
-1. Select "Add Container"
-2. Provide a descriptive name for the work you will do within the container
-3. Image: Provide the tag for the image you want to use. Jacob and I use ``` nvcr.io/nvidia/cuda:11.0-runtime-ubuntu20.04 ```
+## 2. Create a Container
+1. In the 'Containers' tab
+2. Click on digits-379474947-0
+3. At the top of the page, click `Duplicate/Edit`
 4. In the **Advanced Container Settings**, under **Command & Logging** -> Working Dir: ```/workspace```
 6. Console: tick either TTY, Interactive, or Interactive/TTY. We use Interactive
 7. Driver: select json-file
@@ -28,7 +20,9 @@ Once in the local group, you can create a container. Before doing so, you need t
 9. Click **Deploy Container** to finish
 10. Check under the "Containers" tab to see that your container says it's running. 
 
-## 4. Enter the Console
+(Note: _The documentation for [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) expects that you have set up your container like this.)
+
+## 3. Enter the Console
 * There are two ways to enter the console of a container:
     1. Under **Quick Actions** click the ```>_``` icon
     2. Click your container's name, then click the button labeled **Console**
