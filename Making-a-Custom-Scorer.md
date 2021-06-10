@@ -31,6 +31,5 @@ python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . \
 First, cd into /workspace
 ```bash
 cd DeepSpeech
-./generate_scorer_package --alphabet data/alphabet.txt --lm data/lm/lm.binary --vocab data/lm/vocab-500000.txt \
-  --package kenlm.scorer --default_alpha 0.931289039105002 --default_beta 1.1834137581510284
+./generate_scorer_package --alphabet ../alphabet.txt --lm lm.binary --vocab vocab-500000.txt   --package kenlm.scorer --default_alpha 0.931289039105002 --default_beta 1.1834137581510284
 ```
