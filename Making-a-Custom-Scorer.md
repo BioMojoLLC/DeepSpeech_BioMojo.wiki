@@ -12,7 +12,7 @@ cd build
 cmake ..
 make -j 4
 ```
-## 2. Getting Text Document
+## 2. Getting Language Model Training Text
 First, cd into /workspace
 ```bash
 cd DeepSpeech/data/lm/
