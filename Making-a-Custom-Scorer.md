@@ -18,13 +18,7 @@ First, cd into /workspace
 cd DeepSpeech/data/lm/
 wget http://www.openslr.org/resources/11/librispeech-lm-norm.txt.gz
 ```
-## 3. Using taskcluster.py to Set Up the Scorer Generation Files
-First, cd into /workspace
-```bash
-cd DeepSpeech
-python3 util/taskcluster.py --target .
-```
-## 4. Generating Language Model
+## 3. Generating Language Model
 First, cd into /workspace
 ```bash
 cd DeepSpeech/data/lm
@@ -33,7 +27,7 @@ python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . \
   --arpa_order 5 --max_arpa_memory "85%" --arpa_prune "0|0|1" \
   --binary_a_bits 255 --binary_q_bits 8 --binary_type trie
 ```
-## 5. Generating Scorer Package
+## 4. Generating Scorer Package
 First, cd into /workspace
 ```bash
 cd DeepSpeech
