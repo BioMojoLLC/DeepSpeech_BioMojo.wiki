@@ -24,7 +24,7 @@ First, cd into /workspace
 cd DeepSpeech
 python3 util/taskcluster.py --target .
 ```
-## 4. Generating Vocab list
+## 4. Generating Language Model
 First, cd into /workspace
 ```bash
 cd DeepSpeech/data/lm
