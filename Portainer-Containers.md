@@ -10,12 +10,12 @@ The server has a public IP address that is accessible by anyone with an internet
 * You will then see the working group called local, click that to enter. You are now ready to set up your own container environment
 
 ## 2. Create a Container
-1. In the `Containers` tab.
-2. Click on digits-379474947-0.
-3. At the top of the page, click `Duplicate/Edit`.
+1. In the **Containers** tab.
+2. Click on **digits-379474947-0**.
+3. At the top of the page, click **Duplicate/Edit**.
 4. Change the name of the Container to something unique.
-6. Under `Network ports configuration`, change the the host and container ports to a port that is not in use by another container.
-7. Under `Actions`, click `Deploy the container`.
+6. Under **Network ports configuration**, change the the host and container ports to a port that is not in use by another container.
+7. Under **Actions**, click **Deploy the container**.
 8. Assuming no errors occur, your container should deploy successfully.
 
 (Note: _The documentation for [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) expects that you have set up your container like this.)
