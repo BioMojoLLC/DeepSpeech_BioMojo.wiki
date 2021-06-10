@@ -34,7 +34,7 @@ cd DeepSpeech/data/lm
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/native_client.amd64.cuda.linux.tar.xz
 tar xvf native_client.*.tar.xz
 rm native_client.amd64.cuda.linux.tar.xz
-./generate_scorer_package --alphabet ../alphabet.txt --lm lm.binary --vocab vocab-500000.txt   --package kenlm.scorer --default_alpha 0.931289039105002 --default_beta 1.1834137581510284 --force_bytes_output_mode
+./generate_scorer_package --alphabet ../alphabet.txt --lm lm.binary --vocab vocab-500000.txt   --package kenlm.scorer --default_alpha 0.931289039105002 --default_beta 1.1834137581510284
 ```
 This will create a scorer package called kenlm.scorer in /workspace/DeepSpeech/data/lm
 ## 5. Using Scorer
