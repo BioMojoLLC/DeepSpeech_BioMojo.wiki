@@ -5,7 +5,7 @@ This documentation shows how to tune a pre-trained model. The example here will 
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page
 
 ## 2. Tuning Data and Scripts
-cd into /workspace
+cd into /DeepSpeech
 
 This will get DeepSpeech's .wav files and save them in an audio folder.
 ```bash
@@ -17,8 +17,8 @@ Load Biomojo's scripts and audio files into DeepSpeech and mark the script as ex
 ```bash
 cd DeepSpeech
 mkdir data/bm_test
-cp ../DeepSpeech_BioMojo/data/* data/bm_test
-cp ../DeepSpeech_BioMojo/scripts/tuning.sh bin
+cp DeepSpeech_BioMojo/data/* data/bm_test
+cp DeepSpeech_BioMojo/scripts/tuning.sh bin
 chmod u+x bin/tuning.sh
 cat bin/tuning.sh
 cat data/bm_test/bm.csv
