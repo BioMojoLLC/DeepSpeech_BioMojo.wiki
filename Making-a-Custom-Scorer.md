@@ -31,17 +31,26 @@ You may run into an issue using generate_lm.py with custom .txt or .txt.gz files
 ```bash
 pip3 install progressbar2
 ```
-## 4. Generating Scorer Package
+## 4. Finding Optimal alpha and beta
+First, cd into /workspace
+```bash
+cd DeepSpeech
+python3 lm_optimizer.py --test_files data/bm_test/bm.csv --checkpoint_dir fine_tuning_checkpoints
+```
+## 5. Generating Scorer Package
 First, cd into /workspace
 ```bash
 cd DeepSpeech/data/lm
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/native_client.amd64.cuda.linux.tar.xz
 tar xvf native_client.*.tar.xz
 rm native_client.amd64.cuda.linux.tar.xz
-./generate_scorer_package --alphabet ../alphabet.txt --lm lm.binary --vocab vocab-500000.txt   --package kenlm.scorer --default_alpha 0.931289039105002 --default_beta 1.1834137581510284
+```
+Replace [alpha] and [beta] with the alpha and beta values you found in step 4.
+```bash
+./generate_scorer_package --alphabet ../alphabet.txt --lm lm.binary --vocab vocab-500000.txt   --package kenlm.scorer --default_alpha [alpha] --default_beta [beta]
 ```
 This will create a scorer package called kenlm.scorer in /workspace/DeepSpeech/data/lm
-## 5. Using Scorer
+## 6. Using Scorer
 First, cd into /workspace
 ```bash
 cd DeepSpeech/data/lm
