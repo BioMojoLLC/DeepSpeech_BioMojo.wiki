@@ -24,6 +24,19 @@ cat bin/tuning.sh
 cat data/bm_test/bm.csv
 ```
 
+Alternatively, you can load the audio files from the Google Drive.<br>
+First, run the Zip_Database script in Shared Drive. This will create a zip file called database.zip in the drive.<br>
+Then, in your container on the server, cd into /workspace, then run
+```bash
+pip3 install gdown
+gdown https://drive.google.com/uc?id=1i95IMZS5K3OCaXFcEI8yLq52G2iyd6Ft
+unzip database.zip
+mkdir DeepSpeech/data/bm_test
+mv Database bm_test
+cp -r bm_test DeepSpeech/data/
+```
+** If you are loading audio from Google Drive, make sure you have emptied the bm_test directory first.
+
 ## 3. Model and Scorer
 You can use any .pbmm (model) or .scorer (Scorer) you wish. These are just the default files. 
 
