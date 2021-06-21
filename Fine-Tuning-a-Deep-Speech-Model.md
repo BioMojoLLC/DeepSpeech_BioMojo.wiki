@@ -25,7 +25,7 @@ cat data/bm_test/bm.csv
 ```
 
 Alternatively, you can load the audio files from the Google Drive.<br>
-First, run the Zip_Database script in Shared Drive. This will create a zip file called database.zip in the drive.<br>
+First, run the Zip_Database script in the Shared Drive. This will create a zip file called database.zip in the drive.<br>
 Then, in your container on the server, cd into /workspace, then run
 ```bash
 pip3 install gdown
