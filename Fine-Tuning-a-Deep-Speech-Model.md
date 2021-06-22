@@ -5,7 +5,7 @@ This documentation shows how to tune a pre-trained model. The example here will 
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page
 
 ## 2. Tuning Data and Scripts
-cd into /DeepSpeech
+cd into /workspace
 
 This will get DeepSpeech's .wav files and save them in an audio folder.
 ```bash
@@ -13,15 +13,17 @@ curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.
 tar xvf audio-0.9.3.tar.gz
 ```
 
-Load Biomojo's scripts and audio files into DeepSpeech and mark the script as executable
+Data folder and script setup
 ```bash
-cd DeepSpeech
-mkdir data/bm_test
-cp ../DeepSpeech_BioMojo/data/* data/bm_test
-cp ../DeepSpeech_BioMojo/scripts/tuning.sh bin
-chmod u+x bin/tuning.sh
-cat bin/tuning.sh
-cat data/bm_test/bm.csv
+mkdir DeepSpeech/data/bm_test
+cp DeepSpeech_BioMojo/scripts/tuning.sh DeepSpeech/bin
+chmod u+x DeepSpeech/bin/tuning.sh
+cat DeepSpeech/bin/tuning.sh
+```
+
+Load the original small scale data still in BioMojo's Github
+```bash
+cp DeepSpeech_BioMojo/data/* data/bm_test
 ```
 
 Alternatively, you can load the audio files from the Google Drive.<br>
@@ -39,15 +41,16 @@ mv Database/* DeepSpeech/data/bm_test
 ## 3. Model and Scorer
 You can use any .pbmm (model) or .scorer (Scorer) you wish. These are just the default files. 
 
-cd into /DeepSpeech
+cd into /workspace
 ```bash 
+cd /DeepSpeech
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.scorer
 ```
 
 ## 4. Checkpoint Data
 
-Set up the directories in DeepSpeech
+Set up the directories in /DeepSpeech
 ```bash 
 mkdir load_checkpoints
 mkdir exports
