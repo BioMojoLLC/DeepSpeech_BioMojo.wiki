@@ -35,7 +35,6 @@ First, cd into /workspace
 cd DeepSpeech
 python3 lm_optimizer.py --test_files data/bm_test/bm.csv --checkpoint_dir fine_tuning_checkpoints --n_hidden 2048 --n_trials 6
 ```
-After finding the optimal alpha and beta, you will want to rerun step 3 with the new alpha and beta values.
 ## 5. Generating Scorer Package
 First, cd into /workspace
 ```bash
