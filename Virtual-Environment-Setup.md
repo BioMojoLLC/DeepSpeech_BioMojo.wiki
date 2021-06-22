@@ -37,3 +37,22 @@ git config --global credential.helper cache
 git config --global user.email "your.email@biomojo.com"
 git config --global user.name "Your Name"
 ```
+
+## One big setup Script for Ryan to be lazy
+```bash
+apt-get update
+apt-get install python3-venv
+python3 -m venv $HOME/tmp/deepspeech-train-venv
+source $HOME/tmp/deepspeech-train-venv/bin/activate
+git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech
+
+cd DeepSpeech
+pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0
+pip3 install --upgrade -e .
+pip3 install deepspeech-gpu
+pip3 install nvidia-pyindex
+pip3 install nvidia-tensorflow[horovod]
+
+cd ..
+git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
+```
