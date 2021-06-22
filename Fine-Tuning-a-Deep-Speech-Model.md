@@ -32,7 +32,7 @@ pip3 install gdown
 gdown https://drive.google.com/uc?id=1i95IMZS5K3OCaXFcEI8yLq52G2iyd6Ft
 unzip database.zip
 mkdir DeepSpeech/data/bm_test
-mv Database bm_test
+mv Database DeepSpeech/data/bm_test
 cp -r bm_test DeepSpeech/data/
 ```
 ** If you are loading audio from Google Drive, make sure you have emptied the bm_test directory first.
