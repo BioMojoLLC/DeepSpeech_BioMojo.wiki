@@ -43,7 +43,7 @@ You can use any .pbmm (model) or .scorer (Scorer) you wish. These are just the d
 
 cd into /workspace
 ```bash 
-cd /DeepSpeech
+cd DeepSpeech
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm
 wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.scorer
 ```
