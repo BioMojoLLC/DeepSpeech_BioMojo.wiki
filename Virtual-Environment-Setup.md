@@ -40,7 +40,7 @@ git config --global user.name "Your Name"
 
 ## One big setup Script for Ryan to be lazy
 ```bash
-apt-get update
+apt-get -y update
 apt-get install python3-venv
 python3 -m venv $HOME/tmp/deepspeech-train-venv
 source $HOME/tmp/deepspeech-train-venv/bin/activate
