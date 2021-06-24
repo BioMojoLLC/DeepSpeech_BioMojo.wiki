@@ -78,7 +78,12 @@ This is going to take a few minutes.
 ```bash
 sh bin/tuning.sh
 ```
-
+## Testing the Model
+You can run just the test portion of fine-tuning using a custom test set. This 
+can help identify the areas your model is lacking. 
+```bash
+CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py  --test_files path/to/test.csv --checkpoint_dir path/to/checkpoints/
+```
 ## 6. Run the fine-tuned model
 
 ### Create a mmap-able model for inference
