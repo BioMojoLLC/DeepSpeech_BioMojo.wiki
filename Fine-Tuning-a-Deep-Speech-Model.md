@@ -78,7 +78,7 @@ This is going to take a few minutes.
 ```bash
 sh bin/tuning.sh
 ```
-## Testing the Model
+### Testing the Model
 You can run just the test portion of fine-tuning using a custom test set. This 
 can help identify the areas your model is lacking. 
 ```bash
