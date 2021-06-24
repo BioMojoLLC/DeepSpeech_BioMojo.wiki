@@ -80,7 +80,7 @@ sh bin/tuning.sh
 ```
 ### Testing the Model
 You can run just the test portion of fine-tuning using a custom test set. This 
-can help identify the areas your model is lacking. 
+can help identify the areas in which your model performs poorly
 ```bash
 CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py  --test_files path/to/test.csv --checkpoint_dir path/to/checkpoints/
 ```
