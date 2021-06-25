@@ -47,8 +47,8 @@ git config --global user.name "Your Name"
 ```bash
 apt-get -y update 
 apt-get install python3-venv
-python3 -m venv $HOME/tmp/deepspeech-train-venv
-source $HOME/tmp/deepspeech-train-venv/bin/activate
+python3 -m venv venv
+source venv/bin/activate
 git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech
 
 cd DeepSpeech
