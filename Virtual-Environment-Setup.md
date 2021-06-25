@@ -3,11 +3,16 @@ You should use this virtual environment when working with DeepSpeech. This shoul
 ```bash
 apt-get update
 apt-get install python3-venv
-python3 -m venv $HOME/tmp/deepspeech-train-venv
+python3 -m venv venv
 ```
 ### Connecting to Python Virtual Environment
+Old Way:
 ```bash
 source $HOME/tmp/deepspeech-train-venv/bin/activate
+```
+New Way:
+```bash
+source venv/bin/activate
 ```
 ### Disconnecting from Python Virtual Environment
 ```bash
