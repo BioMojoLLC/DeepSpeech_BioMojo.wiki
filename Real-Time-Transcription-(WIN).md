@@ -40,6 +40,8 @@ wget http://www.steinberg.net/sdk_downloads/asiosdk2.3.zip
 SET PATH=$(pwd)"/mxe/usr/bin:$PATH"
 ```
 
+\Open the file mxe/src/portaudio.mk and change --with-winapi=wmme,directx,wdmks,wasapi to --with-winapi=wmme,directx,wdmks,wasapi,asio (and make sure to keep the backslash at the end of the line). To the first line starting with "$(MAKE)", append " EXAMPLES= SELFTESTS=" (without the quotes). Delete the 4 lines before the last line (i.e. keep the line with "endef"). After saving your changes, please continue:
+
 
 ```cd``` into your mic_vad_streaming folder, install the requirements
 ```bash
