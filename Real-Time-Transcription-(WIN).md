@@ -34,6 +34,7 @@ In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) rep
 ### Download the requirements
 ```cd``` into your mic_vad_streaming folder, install the requirements
 ```bash
+pip install deepspeech
 pip install -r requirements.txt
 ```
 ### Run mic_vad_streaming
