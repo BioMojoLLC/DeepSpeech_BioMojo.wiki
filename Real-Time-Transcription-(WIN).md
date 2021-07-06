@@ -3,7 +3,7 @@ This quick guide shows how to set up your windows commmand prompt for running De
 * python version **3.6**
 * A working computer microphone
 * A folder for DeepSpeech work in your system 
-* Basic knowledge of commands to navigate within the Windows command prompt
+* Basic knowledge of commands to navigate within the Windows Command Prompt
 
 ### Set up Virtual Environment
 
