@@ -28,7 +28,6 @@ deactivate
 In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) repository, there is a subdirectory - [mic_vad_streaming](https://github.com/mozilla/DeepSpeech-examples/tree/r0.9/mic_vad_streaming). This directory contains everything we need for real time transcription using DeepSpeech. You can download the directory through [DownGit](https://downgit.github.io/#/home) using the mic_vad_streaming link. Unzip the downloaded folder and save it into your local DeepSpeech directory. 
 
 ### Download the requirements
-
 ```cd``` into your mic_vad_streaming folder, install the requirements
 ```bash
 pip install -r requirements.txt
