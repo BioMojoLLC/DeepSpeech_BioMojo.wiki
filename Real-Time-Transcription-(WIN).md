@@ -31,6 +31,5 @@ In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) rep
 ```cd``` into your mic_vad_streaming folder
 ```bash
 sudo apt install portaudio19-dev
-
-pip install requirements.txt
+pip install -r requirements.txt
 ```
