@@ -8,7 +8,7 @@ You need the following:
 * Basic knowledge of commands to navigate within the Windows Command Prompt
 
 ### Set up Virtual Environment
-
+Start the windows command prompt as **Administrator**
 Install virtualenv
 ```bash
 pip install virtualenv
