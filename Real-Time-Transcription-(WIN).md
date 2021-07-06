@@ -25,4 +25,4 @@ deactivate
 ```
 
 ### Get mic_vad_streaming
-In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) repository, there is a subdirectory - [mic_vad_streaming](https://github.com/mozilla/DeepSpeech-examples/tree/r0.9/mic_vad_streaming). This directory contains everything we need for real time transcription using DeepSpeech. Lets save this folder inside of our DeepSpeech folder.
+In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) repository, there is a subdirectory - [mic_vad_streaming](https://github.com/mozilla/DeepSpeech-examples/tree/r0.9/mic_vad_streaming). This directory contains everything we need for real time transcription using DeepSpeech. You can download the directory through [DownGit](https://downgit.github.io/#/home) using the mic_vad_streaming link. 
