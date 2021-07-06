@@ -9,6 +9,7 @@ You need the following:
 
 ### Set up Virtual Environment
 Start the windows command prompt as **Administrator**
+
 Install virtualenv
 ```bash
 pip install virtualenv
