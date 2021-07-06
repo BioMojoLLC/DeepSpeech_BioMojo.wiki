@@ -1,8 +1,9 @@
 ### Overview
 This quick guide shows how to set up your windows commmand prompt for running DeepSpeech in real time. The assumption is that you have the following:
-* python -v == 3.6
-* pip
+* python version **3.6**
+* A working computer microphone
 * A folder for DeepSpeech work in your system 
+* Basic knowledge of commands to navigate within the Windows command prompt
 
 ### Set up Virtual Environment
 
