@@ -28,7 +28,18 @@ deactivate
 In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) repository, there is a subdirectory - [mic_vad_streaming](https://github.com/mozilla/DeepSpeech-examples/tree/r0.9/mic_vad_streaming). This directory contains everything we need for real time transcription using DeepSpeech. You can download the directory through [DownGit](https://downgit.github.io/#/home) using the mic_vad_streaming link. Unzip the downloaded folder and save it into your local DeepSpeech directory. 
 
 ### Download the requirements
-Before you can install the requirements, you need to follow the directions at this [link](https://github.com/spatialaudio/portaudio-binaries) to get and setup the portaudio binaries. Its a fairly tedious set of steps, be warned. 
+Before you can install the requirements, you need to to get and setup the portaudio binaries. These are a slight modification of the instructions found [here](https://github.com/spatialaudio/portaudio-binaries).
+
+```bash
+git clone https://github.com/mxe/mxe.git
+cd mxe
+git fetch origin pull/2631/head:pa-19.7.0
+git checkout pa-19.7.0
+cd ..
+wget http://www.steinberg.net/sdk_downloads/asiosdk2.3.zip
+SET PATH=$(pwd)"/mxe/usr/bin:$PATH"
+```
+
 
 ```cd``` into your mic_vad_streaming folder, install the requirements
 ```bash
