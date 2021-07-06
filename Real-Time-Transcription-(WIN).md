@@ -1,1 +1,25 @@
-// TODO
+### Overview
+This quick guide shows how to set up your windows commmand prompt for running DeepSpeech in real time. The assumption is that you have the following already:
+* python
+* pip
+* A folder for DeepSpeech work in your system (Including a cloned DeepSpeech repository folder)
+
+### Set up Virtual Environment
+
+Install virtualenv
+```bash
+pip install virtualenv
+```
+
+Create a folder to hold the environment 
+```bash
+python3 -m venv venv
+```
+Activate the environment
+```bash 
+venv\Scripts\activate
+```
+deactivate the environment
+```bash
+deactivate
+```
