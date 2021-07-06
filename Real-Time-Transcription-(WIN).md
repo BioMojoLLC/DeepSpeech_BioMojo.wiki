@@ -23,3 +23,6 @@ deactivate the environment
 ```bash
 deactivate
 ```
+
+### Get mic_vad_streaming
+In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) repository, there is a subdirectory - [mic_vad_streaming](https://github.com/mozilla/DeepSpeech-examples/tree/r0.9/mic_vad_streaming). 
