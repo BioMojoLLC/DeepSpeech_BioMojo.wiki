@@ -45,7 +45,7 @@ python mic_vad_streaming.py -m path\to\model.pbmm -s path\to\scorer.scorer
 
 When running this, you may get errors with dependencies not being installed. 
 I had to run the following lines to finish getting all the dependencies:
-* ```bash
+```bash
 pip install pipwin
 pipwin refresh
 pipwin install pyaudio
