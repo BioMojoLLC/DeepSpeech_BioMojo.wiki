@@ -1,6 +1,6 @@
 ### Overview
-This quick guide shows how to set up your windows commmand prompt for running DeepSpeech in real time. The assumption is that you have the following already:
-* python
+This quick guide shows how to set up your windows commmand prompt for running DeepSpeech in real time. The assumption is that you have the following:
+* python 3.6
 * pip
 * A folder for DeepSpeech work in your system (Including a cloned DeepSpeech repository folder)
 
