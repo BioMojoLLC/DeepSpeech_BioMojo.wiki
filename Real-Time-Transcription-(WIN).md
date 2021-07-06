@@ -34,6 +34,12 @@ In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) rep
 pip install -r requirements.txt
 ```
 ### Run mic_vad_streaming
+
 ```bash
 python mic_vad_streaming.py -m path\to\model.pbmm -s path\to\scorer.scorer
 ```
+
+When running this, you may get errors with dependencies not being installed. 
+I had to run the following lines to finish getting all the dependencies:
+* ```pip install webrtcvad-wheels```
+* ```pip install halo```
