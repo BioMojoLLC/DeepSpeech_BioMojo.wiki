@@ -29,7 +29,9 @@ In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) rep
 
 ### Download the requirements
 ```cd``` into your mic_vad_streaming folder
+Before you can install the requirements, you need to follow the directions at this [link](https://github.com/spatialaudio/portaudio-binaries) to get and setup the portaudio binaries. Its a fairly tedious set of steps, be warned. 
+
+install the requirements
 ```bash
-sudo apt install portaudio19-dev
 pip install -r requirements.txt
 ```
