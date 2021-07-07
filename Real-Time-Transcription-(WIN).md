@@ -46,6 +46,8 @@ pipwin install pyaudio
 pip install webrtcvad-wheels
 pip install halo
 pip install scipy
+```
+
 ## 4. Run mic_vad_streaming
 
 template:
