@@ -92,7 +92,11 @@ CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py  --test_files path/to/test.csv --ch
 
 Create a mmap-able model for inference
 ```bash
-python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memmapped_format --branch r1.15 --target ../convert_graphdef_memmapped_format --in_graph=exports/output_graph.pb --out_graph=exports/output_graph.pbmm
+python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memmapped_format --branch r1.15 --target .
+```
+Convert
+```bash
+./convert_graphdef_memmapped_format --in_graph=exports/output_graph.pb --out_graph=exports/output_graph.pbmm
 ```
 
 Run!
