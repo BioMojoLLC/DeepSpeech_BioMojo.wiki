@@ -88,14 +88,14 @@ can help identify the areas in which your model performs poorly
 ```bash
 CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py  --test_files path/to/test.csv --checkpoint_dir path/to/checkpoints/
 ```
-## 6. Run the fine-tuned model
+## 7. Run the fine-tuned model
 
-### Create a mmap-able model for inference
+Create a mmap-able model for inference
 ```bash
 python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memmapped_format --branch r1.15 --target ../convert_graphdef_memmapped_format --in_graph=exports/output_graph.pb --out_graph=exports/output_graph.pbmm
 ```
 
-### Run it!
+Run!
 ```bash
 deepspeech --model exports/output_graph.pbmm --audio audio/2830-3980-0043.wav
 ```
