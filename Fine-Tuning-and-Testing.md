@@ -84,10 +84,23 @@ can help identify the areas in which your model performs poorly
 ```bash
 CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py  --test_files path/to/test.csv --checkpoint_dir path/to/checkpoints/
 ```
-## 7. Run the fine-tuned model
 
-Create a mmap-able model for inference
+## 8. Exporting Models
+You can either export as a .pb file and turn that into a memory-mappable format (deprecated), or export the model as a TFLite model. 
 
+### Memory-Mappable:
+After tuning, you will need to export the model with the new fine tuning checkpoints.
 ```bash
-deepspeech --model exports/output_graph.pbmm --audio audio/2830-3980-0043.wav
+CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_dir exports
+```
+Convert exported model
+```bash
+python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memmapped_format --branch r1.15 --target .
+./convert_graphdef_memmapped_format --in_graph=exports/output_graph.pb --out_graph=exports/output_graph.pbmm
+```
+
+### TfLite export 
+To export your model for tflite, you only need to add the flag to DeepSpeech
+```bash
+python3 DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_tflite --export_dir exports
 ```
