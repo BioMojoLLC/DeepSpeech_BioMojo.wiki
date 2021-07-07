@@ -82,7 +82,7 @@ After tuning, you will need to export the model with the new fine tuning checkpo
 ```bash
 CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py  --test_files data/bm_test/general-test.csv --checkpoint_dir fine_tuning_checkpoints --load_checkpoint_dir fine_tuning_checkpoints --export_dir exports
 ```
-### Testing the Model
+## 6. Test the Model
 You can run just the test portion of fine-tuning using a custom test set. This 
 can help identify the areas in which your model performs poorly
 ```bash
