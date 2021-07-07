@@ -91,23 +91,3 @@ Create a mmap-able model for inference
 ```bash
 deepspeech --model exports/output_graph.pbmm --audio audio/2830-3980-0043.wav
 ```
-## 8. Exporting your model 
-You can either export as a .pb file and turn that into a memory-mappable format (deprecated), or export the model as a tflite model. 
-
-### Memory-Mappable:
-
-After tuning, you will need to export the model with the new fine tuning checkpoints.
-```bash
-CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_dir exports
-```
-Convert exported model
-```bash
-python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memmapped_format --branch r1.15 --target .
-./convert_graphdef_memmapped_format --in_graph=exports/output_graph.pb --out_graph=exports/output_graph.pbmm
-```
-
-### Tflite export 
-To export your model for tflite, you only need to add the flag to DeepSpeech
-```bash
-python DeepSpeech.py --load_checkpoint fine_tuning_checkpoints --export_tflite --export_dir exports
-```
