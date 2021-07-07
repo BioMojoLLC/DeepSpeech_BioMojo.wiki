@@ -42,6 +42,8 @@ git config --global credential.helper cache
 git config --global user.email "your.email@biomojo.com"
 git config --global user.name "Your Name"
 ```
+## 5. gdrive setup
+[TODO - Turn This into custom instructions](https://olivermarshall.net/how-to-upload-a-file-to-google-drive-from-the-command-line/)
 
 ## One big setup Script for Ryan to be lazy
 ```bash
