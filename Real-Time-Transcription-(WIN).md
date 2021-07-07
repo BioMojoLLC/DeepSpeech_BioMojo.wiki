@@ -37,14 +37,7 @@ In the [DeepSpeech_Examples](https://github.com/mozilla/DeepSpeech-examples) rep
 pip install deepspeech
 pip install -r requirements.txt
 ```
-## 4. Run mic_vad_streaming
-
-```bash
-python mic_vad_streaming.py -m path\to\model.pbmm -s path\to\scorer.scorer
-```
-
-When running this, you may get errors with dependencies not being installed. 
-I had to run the following lines to finish getting all the dependencies:
+You may or may not need some of the following dependencies. These are the lines I needed to run to finish my dependencies:
 ```bash
 pip install pipwin
 pipwin refresh
@@ -53,4 +46,9 @@ pipwin install pyaudio
 pip install webrtcvad-wheels
 pip install halo
 pip install scipy
+## 4. Run mic_vad_streaming
+
+template:
+```bash
+python mic_vad_streaming.py -m path\to\model.pbmm -s path\to\scorer.scorer
 ```
