@@ -1,7 +1,7 @@
 [Official DeepSpeech Documentation for the scorer](https://mozilla.github.io/deepspeech-playbook/SCORER.html)
 ## 1. Setting Up Kenlm
 DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm.<br>
-First, cd into /workspace
+First, ```cd``` into /workspace
 ```bash
 git clone https://github.com/kpu/kenlm
 cd kenlm
@@ -14,7 +14,7 @@ cmake ..
 make -j 4
 ```
 ## 2. Getting Language Model Training Text
-First, cd into /workspace
+First, ```cd``` into /workspace
 ```bash
 cd DeepSpeech/data/lm/
 wget http://www.openslr.org/resources/11/librispeech-lm-norm.txt.gz
