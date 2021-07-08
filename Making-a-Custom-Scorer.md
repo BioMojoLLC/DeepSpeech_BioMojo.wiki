@@ -36,9 +36,9 @@ cd DeepSpeech
 python3 lm_optimizer.py --test_files data/bm_test/bm.csv --checkpoint_dir fine_tuning_checkpoints --n_hidden 2048 --n_trials 6
 ```
 ## 5. Generating Scorer Package
-First, cd into /workspace
+First, ```cd``` into /workspace
 ```bash
-```cd``` DeepSpeech/data/lm
+cd DeepSpeech/data/lm
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/native_client.amd64.cuda.linux.tar.xz
 tar xvf native_client.*.tar.xz
 rm native_client.amd64.cuda.linux.tar.xz
