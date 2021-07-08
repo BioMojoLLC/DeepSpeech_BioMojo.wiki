@@ -20,7 +20,7 @@ cd DeepSpeech/data/lm/
 wget http://www.openslr.org/resources/11/librispeech-lm-norm.txt.gz
 ```
 ## 3. Generating Language Model
-First, cd into /workspace
+First, ```cd``` into /workspace
 ```bash
 cd DeepSpeech/data/lm
 python3 generate_lm.py --input_txt librispeech-lm-norm.txt.gz --output_dir . --top_k 500000 --kenlm_bins ../../../kenlm/build/bin/ --arpa_order 5 --max_arpa_memory "85%" --arpa_prune "0|0|1" --binary_a_bits 255 --binary_q_bits 8 --binary_type trie
@@ -30,7 +30,7 @@ You may run into an issue using generate_lm.py with custom .txt or .txt.gz files
 pip3 install progressbar2
 ```
 ## 4. Finding Optimal alpha and beta
-First, cd into /workspace
+First, ```cd``` into /workspace
 ```bash
 cd DeepSpeech
 python3 lm_optimizer.py --test_files data/bm_test/bm.csv --checkpoint_dir fine_tuning_checkpoints --n_hidden 2048 --n_trials 6
@@ -38,7 +38,7 @@ python3 lm_optimizer.py --test_files data/bm_test/bm.csv --checkpoint_dir fine_t
 ## 5. Generating Scorer Package
 First, cd into /workspace
 ```bash
-cd DeepSpeech/data/lm
+```cd``` DeepSpeech/data/lm
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/native_client.amd64.cuda.linux.tar.xz
 tar xvf native_client.*.tar.xz
 rm native_client.amd64.cuda.linux.tar.xz
@@ -49,7 +49,7 @@ Replace [alpha] and [beta] with the alpha and beta values you found in step 4.
 ```
 This will create a scorer package called kenlm.scorer in /workspace/DeepSpeech/data/lm
 ## 6. Using Scorer
-First, cd into /workspace
+First, ```cd``` into /workspace
 ```bash
 cd DeepSpeech
 deepspeech --model path/to/model.pbmm --scorer data/lm/kenlm.scorer --audio path/to/audio_file.wav
