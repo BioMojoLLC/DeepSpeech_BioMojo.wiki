@@ -33,7 +33,7 @@ pip3 install progressbar2
 First, ```cd``` into /workspace
 ```bash
 cd DeepSpeech
-python3 lm_optimizer.py --test_files data/bm_test/bm.csv --checkpoint_dir fine_tuning_checkpoints --n_hidden 2048 --n_trials 6
+python3 lm_optimizer.py --test_files data/bm_test/general-test.csv --checkpoint_dir fine_tuning_checkpoints --n_hidden 2048 --n_trials 6
 ```
 ## 5. Generating Scorer Package
 First, ```cd``` into /workspace
