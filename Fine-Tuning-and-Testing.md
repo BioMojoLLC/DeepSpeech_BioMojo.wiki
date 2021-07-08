@@ -31,7 +31,7 @@ First, run the Zip_Database script in the Shared Drive. This will create a zip f
 Then, in your container on the server, cd into /workspace, then run
 ```bash
 pip3 install gdown
-gdown https://drive.google.com/uc?id=1i95IMZS5K3OCaXFcEI8yLq52G2iyd6Ft
+gdown https://drive.google.com/uc?id=1j6uIPa7sb5-WFmBFKCJD82CRUzy1UnTl
 unzip database.zip
 mkdir DeepSpeech/data/bm_test
 mv Database/* DeepSpeech/data/bm_test
