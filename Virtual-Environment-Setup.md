@@ -64,3 +64,4 @@ pip3 install nvidia-tensorflow[horovod]
 cd ..
 git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
 ```
+## 6. TFLite Environment
