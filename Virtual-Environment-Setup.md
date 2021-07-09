@@ -66,11 +66,13 @@ git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
 ```
 ## 6. TFLite Environment
 
+Make a new environment
 ```bash
 python -m venv venv-tflite
 source venv-tflite/bin/activate
 ```
 
+Install Dependencies
 ```bash
 cd DeepSpeech
 pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0 --no-cache-dir
@@ -79,12 +81,13 @@ cd ..
 pip install deepspeech-tflite
 ```
 
+Ensure you have the correct TensorFlow version
 ```bash
 pip3 uninstall tensorflow
 pip3 install tensorflow==1.15.4
 ```
 
-export:
+Now export your model
 ```bash
-python3 -u DeepSpeech.py --load_checkpoint_dir /path/to/checkpoint --export_tflite --export_dir path/to/export
+python3 -u DeepSpeech.py --load_checkpoint_dir path/to/checkpoint --export_tflite --export_dir path/to/export
 ```
