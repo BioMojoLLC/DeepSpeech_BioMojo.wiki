@@ -72,7 +72,7 @@ python -m venv venv-tflite
 source venv-tflite/bin/activate
 ```
 
-Install Dependencies
+Install the dependencies
 ```bash
 cd DeepSpeech
 pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0 --no-cache-dir
