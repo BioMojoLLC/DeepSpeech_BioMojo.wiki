@@ -65,3 +65,8 @@ cd ..
 git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
 ```
 ## 6. TFLite Environment
+
+```bash
+python -m venv venv-tflite
+source venv-tflite/bin/activate
+```
