@@ -74,3 +74,7 @@ source venv-tflite/bin/activate
 pip3 uninstall tensorflow
 pip3 install tensorflow==1.15.4
 ```
+
+```bash
+pip install deepspeech-tflite
+```
