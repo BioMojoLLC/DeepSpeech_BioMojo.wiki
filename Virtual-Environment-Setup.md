@@ -86,5 +86,5 @@ pip3 install tensorflow==1.15.4
 
 export:
 ```bash
-python3 -u DeepSpeech.py --model exports/output_graph.pb --export_tflite --export_dir exports
+deepspeech --model exports/output_graph.pb --export_tflite --export_dir exports
 ```
