@@ -70,3 +70,7 @@ git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
 python -m venv venv-tflite
 source venv-tflite/bin/activate
 ```
+```bash
+pip3 uninstall tensorflow
+pip3 install tensorflow==1.15.4
+```
