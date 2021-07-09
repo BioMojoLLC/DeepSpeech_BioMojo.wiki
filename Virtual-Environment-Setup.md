@@ -85,5 +85,6 @@ pip3 install tensorflow==1.15.4
 ```
 
 export:
-```python3 -u DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_tflite --export_dir exports
+```bash
+python3 -u DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_tflite --export_dir exports
 ```
