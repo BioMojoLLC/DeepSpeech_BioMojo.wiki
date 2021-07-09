@@ -46,24 +46,6 @@ git config --global user.name "Your Name"
 ## 5. Gdrive Setup
 [TODO - Turn This into custom instructions](https://olivermarshall.net/how-to-upload-a-file-to-google-drive-from-the-command-line/)
 
-## One big setup Script for Ryan to be lazy
-```bash
-apt-get -y update 
-apt-get install python3-venv
-python3 -m venv venv
-source venv/bin/activate
-git clone --branch v0.9.3 http://github.com/mozilla/DeepSpeech
-
-cd DeepSpeech
-pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0
-pip3 install --upgrade -e .
-pip3 install deepspeech-gpu
-pip3 install nvidia-pyindex
-pip3 install nvidia-tensorflow[horovod]
-
-cd ..
-git clone https://github.com/BioMojoLLC/DeepSpeech_BioMojo
-```
 ## 6. TFLite Environment
 
 Make a new environment
