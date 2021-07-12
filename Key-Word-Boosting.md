@@ -10,8 +10,6 @@ boost.py -v path/to/vocabfile -o /path/to/outputfile -w word_to_boost -b boost_v
 ```
 
 ## Append the files
-
-Combine
 ```bash
 zcat out.txt lower.txt.gz > new_sentences.txt
 gzip new_sentences.txt
