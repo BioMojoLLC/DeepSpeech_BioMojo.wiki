@@ -13,5 +13,5 @@ gzip out.txt
 ```
 Combine
 ```bash
-zcat out.txt.gz mybigfile.gz > newbigfile.gz
+zcat out.txt.gz lower.txt.gz > new_sentences.txt.gz
 ```
