@@ -1,5 +1,8 @@
-# Overview 
+# Approach
+// TODO 
 # Process
+## Boost Script
+//TODO
 ## Make a new file
 Run the script with specified key word and boosting value
 ```bash
