@@ -2,7 +2,16 @@
 # Process
 ## Make a new file
 Run the script with specified key word and boosting value
-## Append the files
 ```bash
-cat /tmp/smallzip.gz mybigfile.gz > newbigfile.gz
+boost.py -v path/to/vocabfile -o /path/to/outputfile -w word_to_boost -b boost_value
+```
+
+## Append the files
+Compress output file 
+```bash
+gzip out.txt
+```
+Combine
+```bash
+zcat out.txt.gz mybigfile.gz > newbigfile.gz
 ```
