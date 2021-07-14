@@ -114,8 +114,15 @@ I have made a few scripts that will cut up a larger set of data into smaller set
 
 ### general-test.csv
 general-test is constructed for the purpose of identifying overfitting in our models that we train. There are three main ways we theorized the model could overfit on our small dataset:
-* The model could learn the voices we used and not generalize to new voices. voices-test.csv was made to identify if this has occurred.
-* The model could learn the sentences we used and not generalize to new sentences. sentences-test was made to identify if this has occurred. 
+* The model could learn the specific voices we used and not generalize to new voices. voices-test.csv was made to identify if this has occurred.
+* The model could learn the specific sentences we used and not generalize to new sentences. sentences-test was made to identify if this has occurred. 
 * The model could learn any of the small amount of data we used. We made random-test.csv to identify general overfitting to our dataset. 
 
-This test set is composed of sentences, voices, and files the model has never seen. This set is relatively small and not a good representation of how well a model will do in the deployment environment.
+This test set is composed of sentences, voices, and files the model has never seen. This set is relatively small and not a good representation of how well a model will do in the deployment environment. To improve this test, we just need more audio donors, sentences, and vocabulary. 
+
+### cv-test.csv 
+[Common Voice](https://commonvoice.mozilla.org/en?gclid=CjwKCAjwlrqHBhByEiwAnLmYUHs5IKGDYW4xuJg-bSzVnGI5ortmoQuDUUfKgwBX3yRPtkzyowL-SxoCMFYQAvD_BwE) is a mozilla project to collect audio data for training models. This dataset does not include extensive medical terminology, and thus is not good for training in our use case. We can still use this data for testing and checking for regression in our models for general English transcription. 
+
+cv-test was created as a random 4% from the official Common Voice test.csv. This allows the test to run in around 15 minutes and yield approximately similar results to the full test set. 
+
+You can download the Common Voice datasets here
