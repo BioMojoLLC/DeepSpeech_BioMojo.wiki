@@ -125,4 +125,6 @@ This test set is composed of sentences, voices, and files the model has never se
 
 cv-test was created as a random 4% from the official Common Voice test.csv. This allows the test to run in around 15 minutes and yield approximately similar results to the full test set. 
 
-You can download the Common Voice datasets [here](https://commonvoice.mozilla.org/en/datasets). To do this from the command line you just need to enter an email, click the two checkboxes, and copy the link to the **Download English** button. Paste the link in a text editor and put a "\" (without the quotation marks) before every "&". using the ```bash wget "URL" yourEditedURL```
+You can download the Common Voice datasets [here](https://commonvoice.mozilla.org/en/datasets). To do this from the command line you just need to enter an email, click the two checkboxes, and copy the link to the **Download English** button. Paste the link in a text editor and put a "\" (without the quotation marks) before every "&". Using the ```wget "URL" yourEditedURL``` you can download the data. 
+
+The Common Voice data does not come downloaded in a DeepSpeech-recognizable format. You need to run ```python DeepSpeech/bin/import_cv2.p /path/to/cv-corpus``` to reformat the downloaded data. 
