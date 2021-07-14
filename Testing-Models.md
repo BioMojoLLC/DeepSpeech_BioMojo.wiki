@@ -108,7 +108,13 @@ There is a lot of output that gets spit out from Deepspeech, so lets break it do
 Usually when recording the performance of models we only record the average WER displayed in the 3rd line in the above output. This number gives us a quick way to grade models and identify weak points using different tests. 
 
 ## Constructing Tests
-Test sets are just a bunch of audio files, and a csv file that tells DeepSpeech the path **from the csv file to the audio file**, the size of the file, and the transcript for the file. 
+Test sets are comprised of the following items: 
+* Audio files
+* A csv file with 
+  > paths from the csv file to the audio files
+  > sizes of the files
+  > transcripts of the files
+just a bunch of audio files, and a csv file that tells DeepSpeech the path **from the csv file to the audio file**, the size of the file, and the transcript for the file. 
 
 I have made a few scripts that will cut up a larger set of data into smaller sets and save them. These are located on the Shared DeepSpeech email, ask Ryan or Jacob for access to these scripts. 
 
