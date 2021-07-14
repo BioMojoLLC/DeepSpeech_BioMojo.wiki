@@ -1,0 +1,99 @@
+## 1. Set up your environment
+Make sure to follow the steps outlined in [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) to get your environment set up to run DeepSpeech
+ 
+## Running a Test
+The act of actually running a test is very simple. Just specify the test file, checkpoint directory, and any scorer you wish to include in the test (optional). 
+
+```bash 
+python -u Deepspeech.py --test_files /path/to/test.csv --load_checkpoint_dir /path/to/checkpoint/ --scorer /path/to/scorer.scorer
+```
+## Interpreting the Results
+The output of running the test set looks like the following:
+```bash
+Testing model on cv-corpus/clips/cv-test2.csv
+Test epoch | Steps: 632 | Elapsed Time: 0:02:56                                                                                          
+Test on cv-corpus/clips/cv-test2.csv - WER: 0.455496, CER: 0.283215, loss: 45.437840
+--------------------------------------------------------------------------------
+Best WER: 
+--------------------------------------------------------------------------------
+WER: 0.000000, CER: 0.000000, loss: 31.154957
+ - wav: file://cv-corpus/clips/common_voice_en_697974.wav
+ - src: "please stop the recording by pressing the button again when you have finished reading this sentence"
+ - res: "please stop the recording by pressing the button again when you have finished reading this sentence"
+--------------------------------------------------------------------------------
+WER: 0.000000, CER: 0.000000, loss: 28.553116
+ - wav: file://cv-corpus/clips/common_voice_en_20302423.wav
+ - src: "at one time there were many coal mines in north staffordshire"
+ - res: "at one time there were many coal mines in north staffordshire"
+--------------------------------------------------------------------------------
+WER: 0.000000, CER: 0.000000, loss: 23.012711
+ - wav: file://cv-corpus/clips/common_voice_en_675121.wav
+ - src: "the boy took them to the cliff where he had been on the previous day"
+ - res: "the boy took them to the cliff where he had been on the previous day"
+--------------------------------------------------------------------------------
+WER: 0.000000, CER: 0.000000, loss: 21.751331
+ - wav: file://cv-corpus/clips/common_voice_en_651203.wav
+ - src: "a drowning man will clutch at a straw"
+ - res: "a drowning man will clutch at a straw"
+--------------------------------------------------------------------------------
+WER: 0.000000, CER: 0.000000, loss: 18.741430
+ - wav: file://cv-corpus/clips/common_voice_en_19666520.wav
+ - src: "the operatic soprano sarah fox was born in the village and attended giggleswick school"
+ - res: "the operatic soprano sarah fox was born in the village and attended giggleswick school"
+--------------------------------------------------------------------------------
+Median WER: 
+--------------------------------------------------------------------------------
+WER: 0.400000, CER: 0.250000, loss: 17.714415
+ - wav: file://cv-corpus/clips/common_voice_en_212076.wav
+ - src: "how would you like to get a ticket next week"
+ - res: "how would you like to get tiennette"
+--------------------------------------------------------------------------------
+WER: 0.400000, CER: 0.095238, loss: 15.277008
+ - wav: file://cv-corpus/clips/common_voice_en_696015.wav
+ - src: "johnathan assessed the situation carefully"
+ - res: "jonathan asses the situation carefully"
+--------------------------------------------------------------------------------
+WER: 0.411765, CER: 0.152174, loss: 38.727333
+ - wav: file://cv-corpus/clips/common_voice_en_95362.wav
+ - src: "you can try using an eye tracker to accomplish this but the precision isnt quite high enough"
+ - res: "in contributing an i tracked to accomplish this but the precision is quite high enough"
+--------------------------------------------------------------------------------
+WER: 0.416667, CER: 0.216216, loss: 71.196777
+ - wav: file://cv-corpus/clips/common_voice_en_445659.wav
+ - src: "after the prince had been rescued he showed evidence of stockholm syndrome"
+ - res: "after the prince had indeed he showed even of stockholm and rode"
+--------------------------------------------------------------------------------
+WER: 0.416667, CER: 0.283582, loss: 52.653210
+ - wav: file://cv-corpus/clips/common_voice_en_23353381.wav
+ - src: "however he was removed after two innings with soreness in his elbow"
+ - res: "however he was removed after two inanimateness elbow"
+--------------------------------------------------------------------------------
+Worst WER: 
+--------------------------------------------------------------------------------
+WER: 1.000000, CER: 0.416667, loss: 21.859032
+ - wav: file://cv-corpus/clips/common_voice_en_19757749.wav
+ - src: "eskimos do not rub noses"
+ - res: "as amos did not repose"
+--------------------------------------------------------------------------------
+WER: 1.000000, CER: 0.736842, loss: 20.253258
+ - wav: file://cv-corpus/clips/common_voice_en_20890435.wav
+ - src: "from south to north"
+ - res: "romano"
+--------------------------------------------------------------------------------
+WER: 1.000000, CER: 0.272727, loss: 17.291494
+ - wav: file://cv-corpus/clips/common_voice_en_603845.wav
+ - src: "were having hamburgers"
+ - res: "we are having ambages"
+--------------------------------------------------------------------------------
+WER: 1.090909, CER: 0.618421, loss: 180.490189
+ - wav: file://cv-corpus/clips/common_voice_en_19557549.wav
+ - src: "they now typically use european instruments film extracts and recorded music"
+ - res: "the not because obedience to men than a star and the comic could"
+--------------------------------------------------------------------------------
+WER: 1.500000, CER: 0.583333, loss: 17.497221
+ - wav: file://cv-corpus/clips/common_voice_en_599362.wav
+ - src: "itching palm"
+ - res: "i can put"
+--------------------------------------------------------------------------------
+```
+
