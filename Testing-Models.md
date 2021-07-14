@@ -8,7 +8,7 @@ The act of actually running a test is very simple. Just specify the test file, c
 python -u Deepspeech.py --test_files /path/to/test.csv --load_checkpoint_dir /path/to/checkpoint/ --scorer /path/to/scorer.scorer
 ```
 ## 3. Interpreting the Results
-The output of running the test set looks like the following:
+The output of running the test set looks something like the following:
 ```bash
 Testing model on cv-corpus/clips/cv-test2.csv
 Test epoch | Steps: 632 | Elapsed Time: 0:02:56                                                                                          
