@@ -78,12 +78,6 @@ This is going to take a few minutes.
 ```bash
 sh bin/tuning.sh
 ```
-## 6. Test the Model
-You can run just the test portion of fine-tuning using a custom test set. This 
-can help identify the areas in which your model performs poorly
-```bash
-CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py  --test_files path/to/test.csv --checkpoint_dir path/to/checkpoints/
-```
 
 ## 8. Exporting Models
 You can either export as a .pb file and turn that into a memory-mappable format (deprecated), or export the model as a TFLite model. 
