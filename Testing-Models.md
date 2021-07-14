@@ -105,4 +105,17 @@ There is a lot of output that gets spit out from Deepspeech, so lets break it do
 * Median WER - the median 5 files the model ran on
 * Worst WER - the worst 5 files the model ran on
 
-Usually when recording the performance of models we only record the average WER displayed in the 3rd line of the above output. This number gives us a quick way to assess the models and identify weak points by running many tests and models. 
+Usually when recording the performance of models we only record the average WER displayed in the 3rd line in the above output. This number gives us a quick way to grade models and identify weak points using different tests. 
+
+## Constructing Tests
+Test sets are just a bunch of audio files, and a csv file that tells DeepSpeech the path **from the csv file to the audio file**, the size of the file, and the transcript for the file. 
+
+I have made a few scripts that will cut up a larger set of data into smaller sets and save them. These are located on the Shared DeepSpeech email, ask Ryan or Jacob for access to these scripts. 
+
+### general-test.csv
+general-test is constructed for the purpose of identifying overfitting in our models that we train. There are three main ways we theorized the model could overfit on our small dataset:
+* The model could learn the voices we used and not generalize to new voices. voices-test.csv was made to identify if this has occurred.
+* The model could learn the sentences we used and not generalize to new sentences. sentences-test was made to identify if this has occurred. 
+* The model could learn any of the small amount of data we used. We made random-test.csv to identify general overfitting to our dataset. 
+
+This test set is composed of sentences, voices, and files the model has never seen. This set is relatively small and not a good representation of how well a model will do in the deployment environment.
