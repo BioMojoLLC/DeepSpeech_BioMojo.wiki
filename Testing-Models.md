@@ -108,15 +108,9 @@ There is a lot of output that gets spit out from Deepspeech, so lets break it do
 Usually when recording the performance of models we only record the average WER displayed in the 3rd line in the above output. This number gives us a quick way to grade models and identify weak points using different tests. 
 
 ## Constructing Tests
-Test sets are comprised of the following items: 
-* Audio files
-* A csv file with 
-  > paths from the csv file to the audio files
-  > sizes of the files
-  > transcripts of the files
-just a bunch of audio files, and a csv file that tells DeepSpeech the path **from the csv file to the audio file**, the size of the file, and the transcript for the file. 
+Test sets are just a csv file with paths to audio files (from the csv file), sizes of those files, and transcripts.
 
-I have made a few scripts that will cut up a larger set of data into smaller sets and save them. These are located on the Shared DeepSpeech email, ask Ryan or Jacob for access to these scripts. 
+There are a few scripts that will cut up a larger set of data into smaller sets and save them. These are located on the Shared DeepSpeech email, ask Ryan or Jacob for access to these scripts. 
 
 ### General Test (Custom)
 general-test.csv is constructed for the purpose of identifying overfitting in our models that we train. There are three main ways we theorized the model could overfit on our small dataset:
@@ -136,3 +130,4 @@ You can download the Common Voice datasets [here](https://commonvoice.mozilla.or
 The Common Voice data does not come downloaded in a DeepSpeech-recognizable format. You need to run ```python DeepSpeech/bin/import_cv2.py /path/to/cv-corpus``` to reformat the downloaded data. 
 
 ### LibriSpeech Test
+
