@@ -99,7 +99,7 @@ WER: 1.500000, CER: 0.583333, loss: 17.497221
 There is a lot of output that gets spit out from Deepspeech, so lets break it down. 
 
 * Word Error Rate (WER) - This is an average across all files ran against. It is represented as a percentage from 0-1. This tells you how much the model messed up individual words. If this is high, you may want to re-build your scorer (language model). 
-* Character Error Rate (CER) - Represented as a percentage from 0-1. This tells you how often the audio model got characters wrong. Since the audio model maps sequences of audio to sequences of characters, If this is high, you need to re-tune your audio model. 
+* Character Error Rate (CER) - Represented as a percentage from 0-1. This tells you how often the audio model got characters wrong. Since the audio model maps sequences of audio to sequences of characters, if this is high, you need to re-tune your audio model. 
 * Loss - While not the main number you will care about, you can still check out how loss is calculated [here](http://www.cs.toronto.edu/~graves/preprint.pdf)
 * Best WER - the best 5 files the model ran on
 * Median WER - the median 5 files the model ran on
