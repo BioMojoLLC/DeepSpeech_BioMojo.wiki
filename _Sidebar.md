@@ -3,5 +3,5 @@
 - [Using a DeepSpeech Model](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Using-a-DeepSpeech-Model)
 - [Fine Tuning](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Fine-Tuning)
 - [Making a Custom Scorer](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Making-a-Custom-Scorer)
-- [Testing](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Testing)
+- [Testing Models](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Testing-Models)
 - [Real-Time Transcription (WIN)](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Real-Time-Transcription-(WIN))
