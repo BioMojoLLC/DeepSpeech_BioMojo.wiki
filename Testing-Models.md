@@ -111,6 +111,10 @@ Usually when recording the performance of models we only record the average WER 
 Test sets are just a csv file with paths to audio files (from the csv file), sizes of those files, and transcripts.
 
 There are a few scripts that will cut up a larger set of data into smaller sets and save them. These are located on the Shared DeepSpeech email, ask Ryan or Jacob for access to these scripts. 
+These scripts can
+* Remove all files with an associated set of sentences
+* Remove all files with an associated set of sessions
+* Remove a specified percent of files from a set, selected at random.
 
 ### General Test (Custom)
 general-test.csv is constructed for the purpose of identifying overfitting in our models that we train. There are three main ways we theorized the model could overfit on our small dataset:
