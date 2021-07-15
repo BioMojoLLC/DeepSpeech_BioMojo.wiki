@@ -133,7 +133,7 @@ We created cv-test.csv as a random 4% selection from the official Common Voice t
 
 [Common Voice](https://commonvoice.mozilla.org/en?gclid=CjwKCAjwlrqHBhByEiwAnLmYUHs5IKGDYW4xuJg-bSzVnGI5ortmoQuDUUfKgwBX3yRPtkzyowL-SxoCMFYQAvD_BwE) is a Mozilla project to collect audio data for training models. This dataset does not include extensive medical terminology, and thus is not good for training in our use case. We can still use this data for testing and checking for regression in our models for general English transcription. Common Voice was made for large scale audio collection. Due to this nature, there is less rigorous validation, more noise, and wider variety within the datasets making this set significantly harder for DeepSpeech models to transcribe. 
 
-You can download the Common Voice datasets [here](https://commonvoice.mozilla.org/en/datasets). To do this from the command line you just need to enter an email, click the two checkboxes, and copy the link to the **Download English** button. Paste the link in a text editor and put a "\\" (without the quotation marks) before every "&". Run ```wget "URL" your-Edited-URL``` to download the data. 
+You can download the Common Voice datasets [here](https://commonvoice.mozilla.org/en/datasets). To do this from the command line you just need to follow the link, enter an email, click the two checkboxes, and copy the link to the **Download English** button. Paste the link in a text editor and put a "\\" (without the quotation marks) before every "&". Run ```wget "URL" your-Edited-URL``` to download the data. 
 
 The Common Voice data does not come downloaded in a DeepSpeech-recognizable format. You need to run ```python DeepSpeech/bin/import_cv2.py /path/to/cv-corpus``` to reformat the downloaded data. 
 
