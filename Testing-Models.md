@@ -126,7 +126,7 @@ general-test.csv is constructed for the purpose of identifying overfitting in ou
 This test set is composed of sentences, voices, and files the model has never seen. This set is extremely small and is not a good representation of how well a model will do in the deployment environment. To improve this test, we just need To scale up audio collecting and sentence generating operations significantly. 
 
 ### Common Voice Test
-♦ ~1 hour of data
+🔵 ~1 hour of data
 [Common Voice](https://commonvoice.mozilla.org/en?gclid=CjwKCAjwlrqHBhByEiwAnLmYUHs5IKGDYW4xuJg-bSzVnGI5ortmoQuDUUfKgwBX3yRPtkzyowL-SxoCMFYQAvD_BwE) is a Mozilla project to collect audio data for training models. This dataset does not include extensive medical terminology, and thus is not good for training in our use case. We can still use this data for testing and checking for regression in our models for general English transcription. Common voice was made for large scale audio collection. Due to this nature, there is less rigorous validation, more noise, and wider variety within the datasets making this set significantly harder for DeepSpeech models to transcribe. 
 
 cv-test.csv was created as a random 4% from the official Common Voice test.csv. This allows the test to run in around 15 minutes in the worst case and yield approximately similar results to the full test set. 
@@ -136,5 +136,5 @@ You can download the Common Voice datasets [here](https://commonvoice.mozilla.or
 The Common Voice data does not come downloaded in a DeepSpeech-recognizable format. You need to run ```python DeepSpeech/bin/import_cv2.py /path/to/cv-corpus``` to reformat the downloaded data. 
 
 ### LibriSpeech Test
-♦ ~1 hour of data
+🔵 ~1 hour of data
 This 
