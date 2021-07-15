@@ -1,6 +1,6 @@
 ## Use Case
 
-## Comparing Models
+## Comparing Methods
 
 ## Selecting a Model
 
