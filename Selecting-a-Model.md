@@ -1,7 +1,4 @@
 ## Use Case
-
-## Comparing Methods
-
-## Selecting a Model
-
-
+## Optimal Number of Epochs
+## Optimal Dropout Rate
+## Optimal Learning Rate
