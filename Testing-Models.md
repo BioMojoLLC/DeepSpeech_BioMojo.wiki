@@ -142,4 +142,4 @@ The Common Voice data does not come downloaded in a DeepSpeech-recognizable form
 
 This test is created as a random selection of 19% of the official LibriSpeech ASR corpus clean test set (librivox-test-clean.csv). 
 
-The entire LibriSpeech dataset is ~1000 hours long, and is derived from read audiobooks from the LibriVox project. Due to the high-quality audio nature of this data, it is commonly used as a benchmark for audio models to be assessed. The official DeepSpeech documentation cites a 
+The entire LibriSpeech dataset is ~1000 hours long, and is derived from read audiobooks from the LibriVox project. Due to the high-quality audio nature of this data, it is commonly used as a benchmark for assessing audio models. The [DeepSpeech GitHub Documentation](https://github.com/mozilla/DeepSpeech/releases/tag/v0.9.3) cites a 7.06% WER for their default English model. 
