@@ -117,7 +117,8 @@ These scripts can
 * Remove a specified percent of files from a set, selected at random.
 
 ### General Test (Custom)
-♦ ~6.5 mins of data
+🔵 ~6.5 mins of data
+
 general-test.csv is constructed for the purpose of identifying overfitting in our models that we train. There are three main ways we theorized the model could overfit on our small dataset:
 * The model could learn the specific voices we used and not generalize to new voices. voices-test.csv was made to identify if this has occurred.
 * The model could learn the specific sentences we used and not generalize to new sentences. sentences-test was made to identify if this has occurred. 
@@ -127,6 +128,7 @@ This test set is composed of sentences, voices, and files the model has never se
 
 ### Common Voice Test
 🔵 ~1 hour of data
+
 [Common Voice](https://commonvoice.mozilla.org/en?gclid=CjwKCAjwlrqHBhByEiwAnLmYUHs5IKGDYW4xuJg-bSzVnGI5ortmoQuDUUfKgwBX3yRPtkzyowL-SxoCMFYQAvD_BwE) is a Mozilla project to collect audio data for training models. This dataset does not include extensive medical terminology, and thus is not good for training in our use case. We can still use this data for testing and checking for regression in our models for general English transcription. Common voice was made for large scale audio collection. Due to this nature, there is less rigorous validation, more noise, and wider variety within the datasets making this set significantly harder for DeepSpeech models to transcribe. 
 
 cv-test.csv was created as a random 4% from the official Common Voice test.csv. This allows the test to run in around 15 minutes in the worst case and yield approximately similar results to the full test set. 
@@ -137,4 +139,5 @@ The Common Voice data does not come downloaded in a DeepSpeech-recognizable form
 
 ### LibriSpeech Test
 🔵 ~1 hour of data
+
 This 
