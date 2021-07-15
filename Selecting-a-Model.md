@@ -1,6 +1,7 @@
-## The Use Case
+## Use Case
 
 ## Comparing Models
 
-## The Selection
+## Selecting a Model
+
 
