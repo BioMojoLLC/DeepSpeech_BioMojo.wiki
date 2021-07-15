@@ -1,6 +1,6 @@
 - [Portainer Containers](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Portainer-Containers)
 - [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup)
-- [Using a DeepSpeech Model](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Using-a-DeepSpeech-Model)
+- [Basic Model Usage](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Basic-Model-Usage)
 - [Fine Tuning](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Fine-Tuning)
 - [Custom Scorers](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Custom-Scorers)
 - [Testing Models](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Testing-Models)
