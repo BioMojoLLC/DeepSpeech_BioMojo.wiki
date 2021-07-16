@@ -37,12 +37,15 @@ We used the epoch range of 10-15 to identify the optimal values of Learning Rate
 
 ### Optimal Values
 There are two primary value pairs that we found to have great results. 
+* Learning Rate 0.0004, Dropout Rate 0.35
+* Learning Rate 0.35, Dropout Rate 0.29
 
-|Epochs|   Learning Rate |   Dropout Rate | Custom |Common Voice |Librispeech |
+The results are summarized in the following table:
+|Epoch|Learning Rate|Dropout Rate|Custom|Common Voice|Librispeechz|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |10|0.0004|0.35|0.1957|.5714|.1655|
 |15|0.0004|0.35|.1802|.5737|.1680|
 |10|0.0005|0.29|.2053|.5764|.1641|
 |15|0.0005|0.29|.1885|.5749|.1668|
-
+There are a few things to note about the difference between the models:
 
