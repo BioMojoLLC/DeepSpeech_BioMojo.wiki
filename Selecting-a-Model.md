@@ -8,8 +8,20 @@ To select a model with the best training parameters, we made a google sheet [Mod
 This model will be used to transcribe audio from a Doctor-Patient interaction, specifically from the doctor's side. The model will need to be able to transcribe the terminology used by the medical student when speaking to a patient. The model can also be more specialized for the question side of a Q/A type conversation, (better recognition with voice inflection). The model will not have to transcribe much audio outside of this scope, thus some loss of pre-trained knowledge is acceptable.
 
 ## The Final Model 
-
-
+The final model we have selected is trained with the following DeepSpeech parameters: 
+```bash 
+python -u DeepSpeech.py --noearly_stop \
+  --train_files data/bm_test/general-1h-train.csv \
+  --dev_files data/bm_test/general-1h-dev.csv \
+  --train_batch_size 4 \
+  --dev_batch_size 2 \
+  --n_hidden 2048 \
+  --epochs 15 \
+  --max_to_keep 1 \
+  --load_cudnn \
+  --learning_rate 0.0004 \
+  --dropout_rate 0.35
+```
 ### 🔹 Learning Rate -> Dropout Rate
 Learning Rate (LR) and Dropout Rate both have a large impact on the training of a model. To determine the best pair of values, we have to hold one variable fixed and find an optimal value for the other. We can create a few of these parameter "pairs" this way and evaluate which is the best option. I started with a fixed Learning rate and then found the optimal Dropout Rate for that Learning Rate. I did this for two Learning Rates (.0004 and .0005). 
 
