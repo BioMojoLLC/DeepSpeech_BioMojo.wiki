@@ -27,12 +27,12 @@ In the following sections, we discuss how we selected the Learning Rate, Dropout
 ### 🔹 Optimizing Performance
 There are three parameters that have a significant impact on the performance of a model. 
 - Number of Epochs: How "long" we train for
-- Dropout Rate: How frequently we "forget" what we've learned (use higher numbers to simulate having more data)
+- Dropout Rate: How frequently we "forget" what we've learned (Helps to generalize what is learned)
+- Learning Rate: How aggressively we want to explore and search for new patterns
 
-Learning Rate (LR) and Dropout Rate both have a large impact on the training of a model. To determine the best pair of values, we have to hold one variable fixed and find an optimal value for the other. We can create a few of these parameter "pairs" this way and evaluate which is the best option. I started with a fixed Learning rate and then found the optimal Dropout Rate for that Learning Rate. I did this for two Learning Rates (.0004 and .0005). 
+We used the epoch range of 10-15 to identify the optimal values of Learning Rate and Dropout rate. Because there is a distributed effect on the performance that cant be predicted, we want to use values that have the best **distribution** of performance in the target 10-15 range. 
 
-#### LR 0.0004, DR .29
-#### LR 0.0005,
+Learning Rate and Dropout both have an impact on what is learned in training. Because they are not independent, you have to find the optimal **pair** of values for training. The way we do this is to hold one variable fixed, and adjust the other for a range of values and select the model with the best distribution. 
 
 
-### 🔹 Number of Epochs
+
