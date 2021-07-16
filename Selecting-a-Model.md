@@ -8,7 +8,7 @@ To select a model with the best training parameters, we made a google sheet [Mod
 This model will be used to transcribe audio from a Doctor-Patient interaction, specifically from the doctor's side. The model will need to be able to transcribe the terminology used by the medical student when speaking to a patient. The model can also be more specialized for the question side of a Q/A type conversation, (better recognition with voice inflection). The model will not have to transcribe much audio outside of this scope, thus some loss of pre-trained knowledge is acceptable.
 
 ## The Final Model 
-The final model we have selected is trained with the following DeepSpeech parameters: 
+The name for this model in our comparison Document is "E15_DR35_LR4". We trained this model as a fine tuning of the official DeepSpeech 0.9.3 release model. We trained for 15 Epochs using our in-house custom datasets, and did not use any data augmentation. To see how the base model was trained, see the [0.9.3 Release Notes](https://github.com/mozilla/DeepSpeech/releases/tag/v0.9.3). 
 ```bash 
 python -u DeepSpeech.py --noearly_stop \
   --train_files data/bm_test/general-1h-train.csv \
