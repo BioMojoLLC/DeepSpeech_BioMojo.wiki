@@ -44,7 +44,7 @@ The performance results are summarized in the following table:
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |10|0.0004|0.35|0.1957|.5714|.1655|
 |15|0.0004|0.35|.1802|.5737|.1680|
-|-|-|-|-|-|-|
+|-|
 |10|0.0005|0.29|.2053|.5764|.1641|
 |15|0.0005|0.29|.1885|.5749|.1668|
 There are a few things to note about the difference between the models:
