@@ -1,4 +1,6 @@
-To select a model with the best training parameters, we made a google sheet [Models WER Comparison](https://docs.google.com/spreadsheets/d/1oG864b5wLVGUqkFgrgmciZAOpKXwWGwi/edit#gid=2036054904). This document keeps track of how models perform on different test sets with different tuning parameters. In this page, we document how we can use this information to select the optimal model. The document is pictured below:
+To select a model with the best training parameters, we made a google sheet [Models WER Comparison](https://docs.google.com/spreadsheets/d/1oG864b5wLVGUqkFgrgmciZAOpKXwWGwi/edit#gid=2036054904) picrtured below. This document keeps track of how models perform on different test sets with different tuning parameters. In this page, we discuss how we can interpret this information to select the optimal model. 
+
+Models WER Comparison:
 
 ![](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/images/Models%20WER%20Comparison.PNG)
 
