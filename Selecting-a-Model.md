@@ -39,7 +39,7 @@ There are two optimized parameter pairs that we have assessed. One has more cons
 * Learning Rate 0.0004, Dropout Rate 0.35 (Conservative)
 * Learning Rate 0.0005, Dropout Rate 0.29 (Aggressive)
 
-The performance results are summarized in the following table:
+The performance results are summarized in the following table of WER values:
 |Model|Epoch|Learning Rate|Dropout Rate|Custom|Common Voice|LibriSpeech|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Conservative|10|0.0004|0.35|0.1957|.5714|.1655|
