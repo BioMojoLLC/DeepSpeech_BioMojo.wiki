@@ -48,7 +48,7 @@ The performance results are summarized in the following table of WER values:
 |Aggressive|15|0.0005|0.29|.1885|.5749|.1668|
 
 There are a few things to note about the difference between the models:
-* The Conservative model has a 0.83% lower WER.
+* The Conservative model has a 0.83% lower WER on our custom data.
 * The Conservative model generalized to the tougher Common Voice dataset .12% better.
 * The Aggressive model remembered more general English transcription, shown by a .12% better performance on the LibriSpeech test. 
 
