@@ -52,3 +52,6 @@ There are a few things to note about the difference between the models:
 * The Conservative model generalized to the tougher Common Voice dataset .12% better.
 * The Aggressive model remembered more general English transcription, shown by a .12% better performance on the LibriSpeech test. 
 
+The conclusion we can reach from this is that the difference is relatively negligible, but the Conservative model still has an overall better performance.
+
+ If we wanted to spend further time testing new models, we could further lower the learning rate and increase the dropout rate and see how that model performs. 
