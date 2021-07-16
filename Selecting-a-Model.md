@@ -22,7 +22,8 @@ python -u DeepSpeech.py --noearly_stop \
   --learning_rate 0.0004 \
   --dropout_rate 0.35
 ```
-In the following sections, we discuss how we selected the Learning Rate, Dropout Rate, and number of Epochs. 
+This model does really wel
+
 
 ### 🔹 Optimizing Strategy
 There are three parameters that have a significant impact on the performance of a model. 
@@ -37,9 +38,10 @@ We used the epoch range of 10-15 to identify the optimal values of Learning Rate
 ### Optimal Values
 There are two primary value pairs that we found to have great results. 
 
-||   Learning Rate |   Dropout Rate |
-|   1   |   0.0004        |   0.35 |
-|2   |   0.0005        |   0.29
+|      |   Learning Rate |   Dropout Rate |
+|------|-----------------|----------------|
+|   1  |      0.0004     |   0.35         |
+|   2  |      0.0005     |   0.29|
 
 
 
