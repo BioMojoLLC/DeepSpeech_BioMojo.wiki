@@ -34,13 +34,16 @@ If any are not at a Project Rate of 16000 Hz, change the Project Rate in the bot
 To export your changes to a batch of files, click **File** -> **Export** -> **Export Multiple** and select the folder to save to. Re-upload the files to the correct Google Drive folder. 
 
 ### 4. Finish Sessions
-Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. Just enter the id of the session you'd like to collect, and run the script. 
+Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. Just enter the id of the session you'd like to collect, and run the script. If anything goes wrong, you will see it in the output and you can always correct the error and re-run the script. The script will not add duplicates to the Database. 
 
 This script should be able to handle the following error cases, but it is always best to fix them before running the script. 
 * Misspelled/Invalid file names will not be added to the Database. 
 * Will not attempt to add files that were asked for but not provided by the recorder.  
 * Will not add files that are sampled at a rate other than 16000 Hz. 
 * Will not attempt to add recordings that are not Mono-track. 
+* Will not add duplicate files to the Database.
+
+Once the script is finished running, check the **Archive** folder to ensure the session was moved. If you see the session there, then everything went smoothly and there were no errors. Otherwise, check the script's output and correct any errors found. 
 ### 5. Split Data
 Once you have collected a sufficient amount of data, you can split it into Train/Dev/Test splits. In training, you need to have a set of data to train against, a set to "tune" training hyperparameters, and a set to test the final trained model. To eliminate bias, the validation and test sets should be comprised of data the model has never seen before. 
 
