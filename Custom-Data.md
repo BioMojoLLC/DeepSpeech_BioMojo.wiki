@@ -39,8 +39,8 @@ Once you have validated the data, you can use the FinishSessions.ipynb script to
 This script should be able to handle the following error cases, but it is always best to fix them before running the script. 
 * Misspelled/Invalid file names will not be added to the Database. 
 * Will not attempt to add files that were asked for but not provided by the recorder.  
-* Will not add files that are sampled at a rate other than 16000 Hz. 
-* Will not attempt to add recordings that are not Mono-track. 
+* Will only add files that are sampled at a rate of 16000 Hz. 
+* Will only add files that are Mono-track. 
 * Will not add duplicate files to the Database.
 
 Once the script is finished running, check the **Archive** folder to ensure the session was moved. If you see the session there, then everything went smoothly and there were no errors. Otherwise, check the script's output and correct any errors found. 
