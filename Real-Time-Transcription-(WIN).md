@@ -1,5 +1,5 @@
 # Overview
-This quick guide shows how to set up your Windows Command Prompt for running DeepSpeech in real time. 
+This quick guide that explains how to set up your Windows Command Prompt for running DeepSpeech in real time. 
 
 You need the following:
 * python version **3.6** (3.7+ will not work)
