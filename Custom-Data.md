@@ -29,7 +29,7 @@ If any of them are on **Stereo** (two recording channels), you need to manually 
 
 If any are not at a Project Rate of 16000 Hz, change the Project rate in the bottom left to 16000 Hz. 
 
-To export your changes to a batch of files, click **File** -> **Export** -> **Export Multiple** and select the folder to save to. Re-upload the files to the correct Google Drive folder
+To export your changes to a batch of files, click **File** -> **Export** -> **Export Multiple** and select the folder to save to. Re-upload the files to the correct Google Drive folder. 
 
 ### 4. Finish Sessions
 
