@@ -23,6 +23,7 @@ When a recorder is finished with a session, you need to validate a few things.
 * Make sure that the audio files are on Mono recording channel, and 16000 Hz. This can be done by downloading some files and checking them in audacity. 
 * If any of the files don't match the above specs, follow the instructions in the **Resampling** section. 
 * After resampling, re-upload the files to the correct upload folder. 
+* Sometimes people put the audio files in a new folder in their session folder. Make sure to move the audio out of the folder so that the .csv file and .wav files are in the same directory. 
 
 ####  Resampling
 If any of them are on **Stereo** (two recording channels), you need to manually switch each recording to mono. On the recording, click **Audio Track** -> **Split Stereo to Mono**. 
@@ -32,5 +33,11 @@ If any are not at a Project Rate of 16000 Hz, change the Project Rate in the bot
 To export your changes to a batch of files, click **File** -> **Export** -> **Export Multiple** and select the folder to save to. Re-upload the files to the correct Google Drive folder. 
 
 ### 4. Finish Sessions
+Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. Just enter the id of the session you'd like to collect, and run the script. 
 
+This script should be able to handle the following error cases, but it is always best to fix them before running the script. 
+* Misspelled/Invalid file names will not be added to the Database. 
+* Will not attempt to add files that were asked for but not provided by the recorder.  
+* Will not add files that are sampled at a rate other than 16000 Hz. 
+* Will not attempt to add recordings that are not Mono-track. 
 ### 5. Split Data
