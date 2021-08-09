@@ -9,7 +9,7 @@ python3 -m venv venv
 ```bash
 source venv/bin/activate
 ```
-Old Way, used in Jacob's container:
+Old way, used in Jacob's container:
 ```bash
 source $HOME/tmp/deepspeech-train-venv/bin/activate
 ```
