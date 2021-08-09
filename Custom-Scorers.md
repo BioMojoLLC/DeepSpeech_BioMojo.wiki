@@ -1,5 +1,5 @@
 # Overview
-This page runs through how to make a custom scorer. For this page, make sure you have backed out into the ```/workspace``` directory **before every bash section** provided.
+This page runs through how to make a custom scorer. For this page, make sure you have backed out into the ```/workspace``` directory **before every bash section** provided.<br>
 [Official DeepSpeech Documentation for the scorer](https://mozilla.github.io/deepspeech-playbook/SCORER.html)
 ## 1. Setting Up Kenlm
 DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm<br>
