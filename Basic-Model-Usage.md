@@ -18,7 +18,7 @@ wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0
 ```
 
 ## 3. Get Testing Data
-This is just the default DeepSpeech audio data. You can also run the model using BioMojo's audio files. 
+This is just the build in DeepSpeech data. You can get and use any audio file you like.
 
 ```bash
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.9.3.tar.gz
