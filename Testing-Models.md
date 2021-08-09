@@ -97,7 +97,7 @@ WER: 1.500000, CER: 0.583333, loss: 17.497221
 --------------------------------------------------------------------------------
 ```
 That's a lot of output! Lets break it down:
-* WER (Word Error Rate) - This is an average across all files ran against. It is represented as a percentage from 0-1. This tells you how much the model messed up individual words. If this is high, you may want to re-build your scorer (language model). Notice there is an average WER on the 3rd line. This is very useful in quick model evaluation.
+* WER (Word Error Rate) - This is an average across all files ran against. It is represented as a percentage from 0-1. This tells you how much the model messed up individual words. If this is high, you may want to re-build your scorer (language model). Notice there is an **average WER on the 3rd line of output**. This is very useful in quick model evaluation.
 * CER (Character Error Rate) - Represented as a percentage from 0-1. This tells you how often the audio model got characters wrong. Since the audio model maps sequences of audio to sequences of characters, if this is high, you need to re-tune your audio model. 
 * Loss - While not the main number you will care about, you can still check out how loss is calculated [here](http://www.cs.toronto.edu/~graves/preprint.pdf)
 * Best WER - the best 5 file transcriptions
