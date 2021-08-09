@@ -49,6 +49,26 @@ mv deepspeech-0.9.3-checkpoint/* .
 rm -r deepspeech-0.9.3-checkpoint
 rm -r deepspeech-0.9.3-checkpoint.tar.gz
 ```
+## 4. Modifying the Tuning Script
+
+### Script lines
+```export CUDA_VISIBLE_DEVICES=0```
+
+This section is dedicated to discussing how to utilize the fine tuning script located here. 
+### Parameters
+ --train_files ${train_csv} 
+ --train_batch_size 4 \
+ --dev_files ${dev_csv} --dev_batch_size 2 \
+```--load_checkpoint_dir```:
+```--save_checkpoint_dir```:
+```--epochs```:
+```--learning_rate```:
+```--dropout_rate```:
+```--max_to_keep```:
+```--n_hidden 2048```:
+```--(train/dev/test)batch_size```:
+
+
 
 ## 5. Tune the model
 
