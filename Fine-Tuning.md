@@ -38,7 +38,7 @@ mkdir exports
 mkdir fine_tuning_checkpoints
 ```
 
-Get and unpack checkpoint data
+Get and unpack default checkpoint data
 ```bash
 cd load_checkpoints
 curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-checkpoint.tar.gz
