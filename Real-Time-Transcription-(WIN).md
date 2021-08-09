@@ -55,3 +55,4 @@ template:
 ```bash
 python mic_vad_streaming.py -m path\to\model.pbmm -s path\to\scorer.scorer
 ```
+(scorer is optional)
