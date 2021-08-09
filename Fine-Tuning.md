@@ -56,9 +56,9 @@ rm -r deepspeech-0.9.3-checkpoint.tar.gz
 
 This section is dedicated to discussing how to utilize the fine tuning script located [here](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/scripts/tuning.sh). 
 ### What are the Parameters?
-```--load_checkpoint_dir```:<br>
-```--save_checkpoint_dir```:<br>
-```--epochs```:<br>
+```--load_checkpoint_dir```: Specifies the model checkpoint to begin training from<br>
+```--save_checkpoint_dir```: Specifies the model checkpoint to save as. This will create a director if it and save there if it doesn't already exist<br>
+```--epochs```: This is the number of epochs to train for. If 1 epoch is specified, you will see the program output "training: epoch 0". The model at the end of epoch "0" will be saved.<br>
 ```--learning_rate```:<br>
 ```--dropout_rate```:<br>
 ```--max_to_keep```:<br>
