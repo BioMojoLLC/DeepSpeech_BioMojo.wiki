@@ -73,6 +73,10 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 ### Other parts of the script
 ```export CUDA_VISIBLE_DEVICES=0```: You can only train deepspeech with **one** GPU. You can either use GPU 0 or 1 if you have two GPUS. This is useful for sharing server resources with other coworkers, or if possible, running multiple (2) training/testing processes at once. 
 
+```bm_dir="./data/bm_test"```: This variable gets passed into the DeepSpeech training command. This specifies the directory of the .wav and csv files relative to the DeepSpeech directory. 
+
+```train_csv="${bm_dir}/general-train.csv"```: This variable specifies csv file representing the training data.
+```dev_csv="${bm_dir}/general-dev.csv"```: Similar to train_csv, this specifies the csv file for validation during training.
 ## 5. Tune the model
 
 **Run from the DeepSpeech directory**. 
