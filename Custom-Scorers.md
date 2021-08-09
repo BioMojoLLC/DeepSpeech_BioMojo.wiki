@@ -1,6 +1,8 @@
+# Overview
+This page runs through how to make a custom scorer. 
 [Official DeepSpeech Documentation for the scorer](https://mozilla.github.io/deepspeech-playbook/SCORER.html)
 ## 1. Setting Up Kenlm
-DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm.<br>
+DeepSpeech has a version of kenlm included with it, however it does not have all of the functionality we need. This will install the full build of kenlm<br>
 First, ```cd``` into /workspace
 ```bash
 git clone https://github.com/kpu/kenlm
