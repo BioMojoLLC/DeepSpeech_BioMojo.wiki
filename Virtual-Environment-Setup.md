@@ -53,13 +53,13 @@ git config --global user.name "Your Name"
 
 ## 6. TFLite Environment
 
-Make a new environment
+### Make a new environment
 ```bash
 python -m venv venv-tflite
 source venv-tflite/bin/activate
 ```
-
-Install the dependencies
+### Install the dependencies
+When I start running pip commands in the new virtual environment
 ```bash
 cd DeepSpeech
 pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0 --no-cache-dir
@@ -68,13 +68,13 @@ cd ..
 pip3 install deepspeech-tflite
 ```
 
-Ensure you have the correct TensorFlow version
+### Ensure you have the correct TensorFlow version
 ```bash
 pip3 uninstall tensorflow
 pip3 install tensorflow==1.15.4
 ```
 
-Now export your model
+### Now export your model
 ```bash
 python3 -u DeepSpeech.py --load_checkpoint_dir path/to/checkpoint --export_tflite --export_dir path/to/export
 ```
