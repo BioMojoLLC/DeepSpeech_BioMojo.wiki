@@ -59,7 +59,7 @@ python -m venv venv-tflite
 source venv-tflite/bin/activate
 ```
 ### Install the dependencies
-When I start running pip commands in the new virtual environment
+When I start running pip commands in the new virtual environment i get an error pictured like the following:![Pip Error](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/images/pip_cache_error.PNG)
 ```bash
 cd DeepSpeech
 pip3 install --upgrade pip==20.2.2 wheel==0.34.2 setuptools==49.6.0 --no-cache-dir
