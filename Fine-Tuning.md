@@ -1,5 +1,5 @@
 # Overview 
-This documentation shows how to tune a pre-trained modelusing deepspeech. Then we explain how to export a model for transcription.
+This documentation shows how to tune a pre-trained model using DeepSpeech. Then we explain how to export a model for transcription.
 
 ## 1. Virtual Environment Setup
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page.
