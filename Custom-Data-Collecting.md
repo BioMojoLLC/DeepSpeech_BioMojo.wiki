@@ -30,7 +30,7 @@ Once the script is finished go to the **Upload** folder. Find the folder with th
 When a recorder is finished with a session, you need to validate a few things.
 * Check that the transcripts match the actual audio for a few of the files in the session. 
 * Make sure that the audio files are on Mono recording channel, and 16000 Hz. This can be done by downloading some files and checking them in audacity. 
-* If any of the files don't match the above specs, follow the instructions in the **Resampling** section. 
+* If any of the files don't match the above specs, follow the instructions in the **Resampling** section below. 
 * After resampling, re-upload the files to the correct upload folder. 
 * Sometimes people put the audio files in a new folder in their session folder. Make sure to move the audio out of the folder so that the .csv file and .wav files are in the same directory. 
 
@@ -45,10 +45,8 @@ To export your changes to a batch of files, click **File** -> **Export** -> **Ex
 Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. There are another three variable you need to change:
 
 ```session_id```: The ID of the session to collect
-```is_synthetic```: If the session was a synthetic session, flip this to ```True```. This will mark the folder in archive as synthetic.
+```is_synthetic```: If the session was a synthetic session, flip this to ```True```. This will mark the folder in the archive as synthetic.
 ```is_for_replica_studio```: If the session is from Replica Studio, flip this to ```True```. This will make the script flip all phonetic spellings of words into actual spellings.
-
-Just enter the id of the session you'd like to collect, and run the script. If **anything** goes wrong, you will see it in the output and nothing will be saved to the database.
 
 If **any** of the following errors exist, the script will do nothing:
 * Misspelled/Invalid file names
@@ -60,7 +58,7 @@ If **any** of the following errors exist, the script will do nothing:
 Once the script is finished running, check the **Archive** folder to ensure the session was moved and named correctly. If you see the session there, then everything went smoothly and there were no errors. Otherwise, check the script's output and correct any errors found. 
 
 ### 5. Split Data
-Once you have collected a sufficient amount of data, you can split it into Train/Dev/Test splits. In training, you need to have a set of data to train against, a set to "tune" training hyperparameters, and a set to test the final trained model. To eliminate bias, the validation and test sets should be comprised of data the model has never seen before. 
+Once you have collected a sufficient amount of data, you can split it into Train/Dev/Test splits. In training, you need to have a set of data to train against, a set to "tune" training hyperparameters, and a set to test the final trained model. To eliminate bias, the validation and test sets should be composed of data the model has never seen before. 
 
 In the shared drive, there is a script called DataWrangling.ipynb. This script cuts up our small dataset based on the immediate state of the database. To gain access to this script, ask Jacob or Ryan. 
 
@@ -77,5 +75,5 @@ This is where the fun stuff happens. In this section you separate the DataBase i
 #### 4. Reformatting/ Validating Sets
 This section reformats the train/dev/test sets into a format ready for DeepSpeech. It also checks to ensure that you didn't mess up and lose any data while splitting.
 
-#### 4. Saving Data
+#### 5. Saving Data
 **This section is sensitive.** You need to make sure you have this commented out when developing the datasets. You do not want to accidentally overwrite any prior splits. When you are ready, rename the files in this section and save your datasets. 
