@@ -131,7 +131,7 @@ This test set is composed of sentences, voices, and files the model has never se
 ## 4. LibriSpeech Test 
 The entire LibriSpeech dataset is ~1000 hours long, and was carefully selected from read audio books in the LibriVox project. Due to the high-quality nature of this audio data, it is commonly used as a benchmark for assessing audio models. The [DeepSpeech GitHub documentation](https://github.com/mozilla/DeepSpeech/releases/tag/v0.9.3) cites a 7.06% WER for their default English model on the full LibriSpeech clean test set. 
 
-### Custom Test ~54 mins of data
+### Custom Dataset (~54 mins of data)
 This test is created as a random selection of 19% of the official LibriSpeech ASR corpus clean test set (librivox-test-clean.csv). This allows the test to run in around 20 minutes in the worst case and yield approximately similar results to the full test set. 
 
 The name of this test file is ```ls-test2.csv``` and is located on the BioMojo Google drive. The data needed to run ```ls-test2.csv``` is located in the ```deepspeech_v1:latest``` image on the BioMojo server. 
@@ -143,7 +143,7 @@ To download the entire dataset, run ```DeepSpeech/bin/import_librivox.py```. Be 
 ## 5. Common Voice Test 
 [Common Voice](https://commonvoice.mozilla.org/en?gclid=CjwKCAjwlrqHBhByEiwAnLmYUHs5IKGDYW4xuJg-bSzVnGI5ortmoQuDUUfKgwBX3yRPtkzyowL-SxoCMFYQAvD_BwE) is a Mozilla project to collect audio data for training models. This dataset does not include extensive medical terminology, and thus is not good for training in our use case. We can still use this data for testing and checking for regression in our models with general English transcription. Common Voice was made for large scale audio collection. Due to this nature, there is less rigorous validation, more noise, and wider variety within the datasets making this set significantly harder for DeepSpeech models to transcribe. 
 
-### Custom Test ~1 hour of data
+### Custom Dataset (~1 hour of data)
 This test is a random 4% selection from the official Common Voice test set (test.csv). This allows the test to run in around 15 minutes in the worst case and yield approximately similar results to the full test set. 
 
 The name of this test file is ```cv-test.csv``` and is located on the BioMojo Google drive. The data needed to run ```cv-test.csv``` is located in the ```deepspeech_v1:latest``` image on the BioMojo server. 
