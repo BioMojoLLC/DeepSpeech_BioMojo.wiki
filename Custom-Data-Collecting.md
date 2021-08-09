@@ -35,26 +35,47 @@ When a recorder is finished with a session, you need to validate a few things.
 * Sometimes people put the audio files in a new folder in their session folder. Make sure to move the audio out of the folder so that the .csv file and .wav files are in the same directory. 
 
 ####  Resampling
-If any of them are on **Stereo** (two recording channels), you need to manually switch each recording to mono. On the recording, click **Audio Track** -> **Split Stereo to Mono**. 
+If any recordings are set to **Stereo** (two recording channels), you need to manually switch each recording to mono. On the recording, click **Audio Track** -> **Split Stereo to Mono**. 
 
 If any are not at a Project Rate of 16000 Hz, change the Project Rate in the bottom left to 16000 Hz. 
 
 To export your changes to a batch of files, click **File** -> **Export** -> **Export Multiple** and select the folder to save to. Re-upload the files to the correct Google Drive folder. 
 
 ### 4. Finish Sessions
-Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. Just enter the id of the session you'd like to collect, and run the script. If anything goes wrong, you will see it in the output and you can always correct the error and re-run the script. The script will not add duplicates to the Database. 
+Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. There are another three variable you need to change:
 
-This script should be able to handle the following error cases, but it is always best to fix them before running the script. 
-* Misspelled/Invalid file names will not be added to the Database. 
-* Will not attempt to add files that were asked for but not provided by the recorder.  
-* Will only add files that are sampled at a rate of 16000 Hz. 
-* Will only add files that are Mono-track. 
-* Will not add duplicate files to the Database.
+```session_id```: The ID of the session to collect
+```is_synthetic```: If the session was a synthetic session, flip this to ```True```. This will mark the folder in archive as synthetic.
+```is_for_replica_studio```: If the session is from Replica Studio, flip this to ```True```. This will make the script flip all phonetic spellings of words into actual spellings.
 
-Once the script is finished running, check the **Archive** folder to ensure the session was moved. If you see the session there, then everything went smoothly and there were no errors. Otherwise, check the script's output and correct any errors found. 
+Just enter the id of the session you'd like to collect, and run the script. If **anything** goes wrong, you will see it in the output and nothing will be saved to the database.
+
+If **any** of the following errors exist, the script will do nothing:
+* Misspelled/Invalid file names
+* Requested files were not provided
+* Files exist that are not at a sample rate of 16000hz
+* Files exist that are not recorded with a Mono (single) recording track.
+* Files already exist in the Database directory. 
+
+Once the script is finished running, check the **Archive** folder to ensure the session was moved and named correctly. If you see the session there, then everything went smoothly and there were no errors. Otherwise, check the script's output and correct any errors found. 
+
 ### 5. Split Data
 Once you have collected a sufficient amount of data, you can split it into Train/Dev/Test splits. In training, you need to have a set of data to train against, a set to "tune" training hyperparameters, and a set to test the final trained model. To eliminate bias, the validation and test sets should be comprised of data the model has never seen before. 
 
-In the shared drive, there is a script called DataWrangling.ipynb. This script cuts up our small dataset based on the immediate state of the database. There are two code blocks that you do not need to change to use this script. The first block is used to import the entire database into an easy format to work with. Using the session ID and recording number (tuple) as a pandas DataFrame MultiIndex. The second block defines functions that slice data out of a data frame based on the defined logic, and return the sliced out data. The last block is where we define sentences, sessions, and percent's to remove from the database and save for test and validation sets. 
+In the shared drive, there is a script called DataWrangling.ipynb. This script cuts up our small dataset based on the immediate state of the database. To gain access to this script, ask Jacob or Ryan. 
 
-To gain access to this script, ask Jacob or Ryan. 
+There are five main code blocks of interest:
+#### 1. Database Importing
+This section does not need to be edited. This section imports the entire database into an easy format to work with. Using the session ID and recording number (tuple) as a pandas DataFrame MultiIndex.
+
+#### 2. Splitting Functions
+The second block defines functions that slice data out of a data frame based on the defined logic, and return the sliced out data. The most useful of these is remove_random_percent(). This function removes a random percent (represented as a value 0-1) from the DataFrame parameter, and returns the removed values as a DataFrame.
+ 
+#### 3. Data Splitting Logic
+This is where the fun stuff happens. In this section you separate the DataBase into train, dev, and test sets using your _best_ Data Science skills. You can learn more about the way I split our custom DataSets in the document {**INSERT DOC NAME**}. 
+
+#### 4. Reformatting/ Validating Sets
+This section reformats the train/dev/test sets into a format ready for DeepSpeech. It also checks to ensure that you didn't mess up and lose any data while splitting.
+
+#### 4. Saving Data
+**This section is sensitive.** You need to make sure you have this commented out when developing the datasets. You do not want to accidentally overwrite any prior splits. When you are ready, rename the files in this section and save your datasets. 
