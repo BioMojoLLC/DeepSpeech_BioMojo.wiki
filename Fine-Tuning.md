@@ -49,9 +49,7 @@ mv deepspeech-0.9.3-checkpoint/* .
 rm -r deepspeech-0.9.3-checkpoint
 rm -r deepspeech-0.9.3-checkpoint.tar.gz
 ```
-## 4. Modifying the Tuning Script
-
-
+## 4. The Tuning Script
 This section is dedicated to discussing how to utilize the fine tuning script located [here](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/scripts/tuning.sh). 
 ### What are the Parameters?
 ```--load_checkpoint_dir```: Specifies the model checkpoint to begin training from.
@@ -78,7 +76,7 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 ```train_csv="${bm_dir}/general-train.csv"```: This variable specifies csv file representing the training data.
 
 ```dev_csv="${bm_dir}/general-dev.csv"```: Similar to train_csv, this specifies the csv file for validation during training.
-## 5. Tune the model
+## 5. Run Fine Tuning
 
 **Run from the DeepSpeech directory**. 
 This is going to take a few minutes.
@@ -86,10 +84,10 @@ This is going to take a few minutes.
 sh bin/tuning.sh
 ```
 
-## 8. Exporting Models
+# 8. Exporting Models
 You can either export as a .pb file and turn that into a memory-mappable format (deprecated), or export the model as a TFLite model. 
 
-### Memory-Mappable:
+## Memory-Mappable:
 After tuning, you will need to export the model with the new fine tuning checkpoints.
 ```bash
 CUDA_VISIBLE_DEVICES=0 python3 DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_dir exports
@@ -100,7 +98,7 @@ python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memm
 ./convert_graphdef_memmapped_format --in_graph=exports/output_graph.pb --out_graph=exports/output_graph.pbmm
 ```
 
-### TfLite export 
+## TfLite export 
 To export your model for tflite, you only need to add the flag to DeepSpeech
 ```bash
 python3 DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_tflite --export_dir exports
