@@ -121,14 +121,14 @@ We made a script that will cut up a larger set of data into smaller sets and sav
 * Remove and return all files with an associated set of sessions.
 
 ### Custom Tests
--------------- TODO move this information off of the DeepSpeech Biomojo. Project specific information does not belong here
+================= TODO move this information off of the DeepSpeech Biomojo. Project specific information does not belong here
 We constructed ```general-test.csv``` for the purpose of identifying overfitting in our models that we train. We theorized three main ways the model could overfit our data:
 * The model could learn the specific voices we used and not generalize to new voices. voices-test.csv was made to identify if this has occurred.
 * The model could learn the specific sentences we used and not generalize to new sentences. sentences-test was made to identify if this has occurred. 
 * The model could learn any of the small amount of data we used. We made random-test.csv to identify general overfitting to our dataset. 
 
 This test set is composed of sentences, voices, and files the model has never seen. This set is extremely small and not a good representation of how well a model will do in the deployment environment. To improve this test, we would need To scale up audio collecting and sentence generating operations significantly. 
-------------------
+=======================
 ### Common Voice Test
 🔵 ~1 hour of data
 
