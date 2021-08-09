@@ -11,6 +11,8 @@ This process involved the following steps:
 
 ***
 ### 1. Reaching out
+This step is not necessary if generating synthetic data.
+
 The primary goal when asking people if they want to donate audio recordings is to find out how much time they want to spend recording. Generally, it takes one minute to record each sentence in the worst case. If they want to spend an hour, then 50-60 sentences is a good number. If less than an hour, then 25-40 is a good number. 
 
 ### 2. Make a session 
