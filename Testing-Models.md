@@ -128,7 +128,7 @@ We constructed ```general-test.csv``` for the purpose of identifying overfitting
 
 This test set is composed of sentences, voices, and files the model has never seen. This set is extremely small and not a good representation of how well a model will do in the deployment environment. To improve this test, we would need To scale up audio collecting and sentence generating operations significantly. 
 
-## 4. LibriSpeech Test 
+## 4. LibriSpeech Testing
 The entire LibriSpeech dataset is ~1000 hours long, and was carefully selected from read audio books in the LibriVox project. Due to the high-quality nature of this audio data, it is commonly used as a benchmark for assessing audio models. The [DeepSpeech GitHub documentation](https://github.com/mozilla/DeepSpeech/releases/tag/v0.9.3) cites a 7.06% WER for their default English model on the full LibriSpeech clean test set. 
 
 ### Custom Dataset (~54 mins of data)
@@ -140,7 +140,7 @@ The name of this test file is ```ls-test2.csv``` and is located on the BioMojo G
 To download the entire dataset, run ```DeepSpeech/bin/import_librivox.py```. Be mindful, this may take a few hours. 
 
 
-## 5. Common Voice Test 
+## 5. Common Voice Testing
 [Common Voice](https://commonvoice.mozilla.org/en?gclid=CjwKCAjwlrqHBhByEiwAnLmYUHs5IKGDYW4xuJg-bSzVnGI5ortmoQuDUUfKgwBX3yRPtkzyowL-SxoCMFYQAvD_BwE) is a Mozilla project to collect audio data for training models. This dataset does not include extensive medical terminology, and thus is not good for training in our use case. We can still use this data for testing and checking for regression in our models with general English transcription. Common Voice was made for large scale audio collection. Due to this nature, there is less rigorous validation, more noise, and wider variety within the datasets making this set significantly harder for DeepSpeech models to transcribe. 
 
 ### Custom Dataset (~1 hour of data)
