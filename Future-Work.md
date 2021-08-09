@@ -1,11 +1,11 @@
 # Research
-###Synthetic data proof of concept
+### Synthetic data proof of concept
 
 ✔ Comparing Learning rate
 
 ☐ Comparing Learning “scale”
 
-###Pinpointing data requirements
+### Pinpointing data requirements
 
 ☐ Real
 
