@@ -20,6 +20,7 @@ Create a folder to hold the environment
 python3 -m venv venv
 ```
 Activate the environment
+Notice, windows command prompt uses '\' instead of '/' as on Linux. 
 ```bash 
 venv\Scripts\activate
 ```
@@ -49,7 +50,6 @@ pip install scipy
 ```
 
 ## 4. Run mic_vad_streaming
-Notice, windows command prompt uses '\' instead of '/' as on Linux. 
 template:
 ```bash
 python mic_vad_streaming.py -m path\to\model.pbmm -s path\to\scorer.scorer
