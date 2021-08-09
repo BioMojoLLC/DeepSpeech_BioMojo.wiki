@@ -9,7 +9,7 @@ You can then run DeepSpeech from the command line. The following documentation s
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page
 
 ## 2. Get a Model/Scorer
-If you are running your own model or your own scorer, you can skip this step. This is just DeepSpeech's default english model and scorer. 
+This is just DeepSpeech's default English model and scorer. If you are running your own model or your own scorer, you can skip this step.  
 
 ```bash
 apt install wget
