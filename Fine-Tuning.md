@@ -100,7 +100,7 @@ python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memm
 ./convert_graphdef_memmapped_format --in_graph=exports/output_graph.pb --out_graph=exports/output_graph.pbmm
 ```
 
-## TfLite export 
+## TfLite Export 
 This requires you are using a TFLite virtual environment. Ensure that you have set up and activated a virtual environment for TFLite. Steps on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page.
 
 To export your model for tflite, you only need to add the flag to DeepSpeech
