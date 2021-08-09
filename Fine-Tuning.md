@@ -84,7 +84,7 @@ This is going to take a few minutes.
 sh bin/tuning.sh
 ```
 
-# 8. Exporting Models
+# Exporting Models
 You can either export as a .pb file and turn that into a memory-mappable format (deprecated), or export the model as a TFLite model. 
 
 ## Memory-Mappable:
