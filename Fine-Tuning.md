@@ -9,7 +9,7 @@ First, run the Zip_Database script in the Shared Drive. This will create a zip f
 You will need the file id of this zip file. To get the id:
 1. Right click on the file
 2. Click **Get Link**
-3. Copy the text after "https://drive.google.com/file/d/" in the link that looks a little like: "HF6ugkD2s9j-R4N8fCk7H1lDr5iu7nNi1"
+3. Copy the text after "https://drive.google.com/file/d/" in the link that looks a little like: <br>"HF6ugkD2s9j-R4N8fCk7H1lDr5iu7nNi1"
 ```bash
 pip3 install gdown
 gdown https://drive.google.com/uc?id=GET_ID_FROM_DRIVE_FILE
