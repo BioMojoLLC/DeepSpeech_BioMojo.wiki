@@ -71,7 +71,7 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 ```--n_hidden 2048```: This effects the shape of the DeepSpeech deep learning model. If you change this number when using the DeepSpeech pre-trained model, the program will break.
 
 ### Other parts of the script
-```export CUDA_VISIBLE_DEVICES=0```: You can only train deepspeech with **one** GPU (unsure why). You can either use GPU 0 or 1 if you have two GPUS. This is useful for sharing server resources with other coworkers, or if possible, running multiple (2) training/testing processes at once. 
+```export CUDA_VISIBLE_DEVICES=0```: You can only train deepspeech with **one** GPU. You can either use GPU 0 or 1 if you have two GPUS. This is useful for sharing server resources with other coworkers, or if possible, running multiple (2) training/testing processes at once. 
 
 ## 5. Tune the model
 
