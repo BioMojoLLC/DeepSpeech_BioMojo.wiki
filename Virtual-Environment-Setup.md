@@ -6,7 +6,6 @@ apt-get install python3-venv
 python3 -m venv venv
 ```
 ### Connecting to Python Virtual Environment
-New Way:
 ```bash
 source venv/bin/activate
 ```
