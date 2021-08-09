@@ -29,7 +29,6 @@ cat DeepSpeech/bin/tuning.sh
 We used the load_checkpoints directory to always hold the default model checkpoint data. <br>
 We then export any .pbmm or .tflite model to the exports directory<br>
 Any fine tuning we complete can save to fine_tuning_checkpoints<br>
-Set up the directories in /DeepSpeech
 ```bash 
 mkdir load_checkpoints
 mkdir exports
