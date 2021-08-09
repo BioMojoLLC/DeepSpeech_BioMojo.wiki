@@ -30,6 +30,7 @@ We used the load_checkpoints directory to always hold the default model checkpoi
 We then export any .pbmm or .tflite model to the exports directory<br>
 Any fine tuning we complete can save to fine_tuning_checkpoints<br>
 ```bash 
+cd DeepSpeech
 mkdir load_checkpoints
 mkdir exports
 mkdir fine_tuning_checkpoints
