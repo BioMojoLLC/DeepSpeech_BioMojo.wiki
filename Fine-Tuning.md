@@ -66,7 +66,7 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 
 ```--max_to_keep```: This will specify how many checkpoints to save in the same "save" checkpoint directory. We keep this value at 1 and manually save each checkpoint using the load and save checkpoint flags. We have not experimented with larger values and how to access individual checkpoints in a checkpoint directory. For future work, we can speed up our training and testing process by specifying a large number to keep and testing each epoch saved in the directory. However, this process is currently unknown.
 
-```--(train/dev/test)batch_size```: We used 4 for the training batch size and 2 for the dev batch size. Increasing these values can improve the speed of training. There are two major downsides to using higher values. 1) Increasing these values may cause Object-Out-of-Memory (OOM) program crashes. 2) Your model may also perform poorer if you train with higher values. 
+```--(train/dev/test)_batch_size```: We used 4 for the training batch size and 2 for the dev batch size. Increasing these values can improve the speed of training. There are two major downsides to using higher values. 1) Increasing these values may cause Object-Out-of-Memory (OOM) program crashes. 2) Your model may also perform poorer if you train with higher values. 
 
 ```--n_hidden 2048```: This effects the shape of the DeepSpeech deep learning model. If you change this number when using the DeepSpeech pre-trained model, the program will break.
 
