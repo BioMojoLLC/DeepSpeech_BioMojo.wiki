@@ -6,13 +6,7 @@ If you have not already, make sure you follow the steps provided on the [Virtual
 
 ## 2. Tuning Data and Scripts
 
-This will get DeepSpeech's .wav files and save them in an audio folder.
-```bash
-curl -LO https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/audio-0.9.3.tar.gz
-tar xvf audio-0.9.3.tar.gz
-```
-
-Data folder and script setup. Assumes you have cloned the DeepSpeech_BioMojo github outside of the DeepSpeech directory
+Script setup. Assumes you have cloned the DeepSpeech_BioMojo github outside of the DeepSpeech directory
 ```bash
 mkdir DeepSpeech/data/bm_test
 cp DeepSpeech_BioMojo/scripts/tuning.sh DeepSpeech/bin
@@ -20,17 +14,12 @@ chmod u+x DeepSpeech/bin/tuning.sh
 cat DeepSpeech/bin/tuning.sh
 ```
 
-Load the original small scale data still in BioMojo's Github
-```bash
-cp DeepSpeech_BioMojo/data/* data/bm_test
-```
-
-Alternatively, you can load the audio files from the Google Drive.<br>
+Load the audio files from the Google Drive.<br>
 First, run the Zip_Database script in the Shared Drive. This will create a zip file called database.zip in the drive.<br>
 Then, in your container on the server, cd into /workspace, then run
 ```bash
 pip3 install gdown
-gdown https://drive.google.com/uc?id=1j6uIPa7sb5-WFmBFKCJD82CRUzy1UnTl
+gdown https://drive.google.com/uc?id=GET_ID_FROM_DRIVE_FILE
 unzip database.zip
 mkdir DeepSpeech/data/bm_test
 mv Database/* DeepSpeech/data/bm_test
@@ -38,7 +27,7 @@ mv Database/* DeepSpeech/data/bm_test
 ** If you are loading audio from Google Drive, make sure you have emptied the bm_test directory first.
 
 ## 3. Model and Scorer
-You can use any .pbmm (model) or .scorer (Scorer) you wish. These are just the default files. 
+You can use any .pbmm (model) or .scorer (scorer) you wish. These are just the default files. 
 
 cd into /workspace
 ```bash 
