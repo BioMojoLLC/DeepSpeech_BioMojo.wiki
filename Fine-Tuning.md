@@ -1,13 +1,11 @@
 # Overview 
-This documentation shows how to tune a pre-trained model using DeepSpeech. Then we explain how to export a model for transcription.
-
+This documentation shows how to tune a pre-trained model using DeepSpeech. Then we explain how to export a model for transcription. This guide assumes you are working on a container made using the steps provided on the [Portainer Containers](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Portainer-Containers) page.
 ## 1. Virtual Environment Setup
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page.
 
 ## 2. Tuning Data and Scripts
-Load the audio files from the Google Drive.<br>
-First, run the Zip_Database script in the Shared Drive. This will create a zip file called database.zip in the drive.<br>
-Then, in your container on the server, cd into /workspace, then run
+Load the audio files from the Google Drive.
+First, run the Zip_Database script in the Shared Drive. This will create a zip file called database.zip in the drive.
 ```bash
 pip3 install gdown
 gdown https://drive.google.com/uc?id=GET_ID_FROM_DRIVE_FILE
