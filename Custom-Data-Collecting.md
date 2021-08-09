@@ -14,9 +14,15 @@ This process involved the following steps:
 The primary goal when asking people if they want to donate audio recordings is to find out how much time they want to spend recording. Generally, it takes one minute to record each sentence in the worst case. If they want to spend an hour, then 50-60 sentences is a good number. If less than an hour, then 25-40 is a good number. 
 
 ### 2. Make a session 
-The script, MakeSessions.ipynb has two variables that must be edited to create a new recording session. The session ID should be a unique number, we just manually increment it's value each time the script gets ran. The other variable, session_length, is just the number of sentences we will ask for them to record. Once these two integers have been specified, you can run the script. 
+The script, MakeSessions.ipynb has three variables that must be edited to create a new recording session.
 
-Once the script is finished go to the **Upload** folder. Find the folder with the associated session ID and shar it with the correct person. 
+```session_id```: This needs to be a unique number not already in the database. Manually increment it's value each time the script gets ran.
+
+```session_length```: This is the number of sentences we will ask for them to record.
+
+```is_for_replica_studio```: Replica Studio is a synthetic audio generating software. It has poor pronunciations for medical terms, so when this value is set to true, the script will convert all occurrences of medical vocabulary terms into the phonetic spellings and save that into the data recording file. This allows for easy copy and pasting from the file into Replica Studio.
+
+Once the script is finished go to the **Upload** folder. Find the folder with the associated session ID and share it with the correct person. 
 
 ### 3. Validate the Recordings
 When a recorder is finished with a session, you need to validate a few things.
