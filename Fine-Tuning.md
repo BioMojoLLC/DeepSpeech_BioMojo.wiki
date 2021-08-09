@@ -59,8 +59,8 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 ```--load_checkpoint_dir```: Specifies the model checkpoint to begin training from<br>
 ```--save_checkpoint_dir```: Specifies the model checkpoint to save as. This will create a director if it and save there if it doesn't already exist<br>
 ```--epochs```: This is the number of epochs to train for. If 1 epoch is specified, you will see the program output "training: epoch 0". The model at the end of epoch "0" will be saved.<br>
-```--learning_rate```:<br>
-```--dropout_rate```:<br>
+```--learning_rate```: This is how fast the model will explore new values. This can make the model "wrong" more often, but find better information faster. We generally find a value between 0.0001 and 0.0005 works best. This is a parameter we are interested in optimizing through training multiple models with different values. <br>
+```--dropout_rate```: This parameter affects how fast we lose information we learn. This value is similar to learning rate in that the optimal value needs to be found through trial and error. This value and learning rate have an effect on one another since they both operate on the information learned in training. **A change in learning rate will change the optimal dropout rate.** <br>
 ```--max_to_keep```:<br>
 ```--n_hidden 2048```:<br>
 ```--(train/dev/test)batch_size```:<br>
