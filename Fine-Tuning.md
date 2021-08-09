@@ -56,16 +56,21 @@ rm -r deepspeech-0.9.3-checkpoint.tar.gz
 
 This section is dedicated to discussing how to utilize the fine tuning script located [here](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/scripts/tuning.sh). 
 ### What are the Parameters?
-```--load_checkpoint_dir```: Specifies the model checkpoint to begin training from<br>
-```--save_checkpoint_dir```: Specifies the model checkpoint to save as. This will create a director if it and save there if it doesn't already exist<br>
-```--epochs```: This is the number of epochs to train for. If 1 epoch is specified, you will see the program output "training: epoch 0". The model at the end of epoch "0" will be saved.<br>
-```--learning_rate```: This is how fast the model will explore new values. This can make the model "wrong" more often, but find better information faster. We generally find a value between 0.0001 and 0.0005 works best. This is a parameter we are interested in optimizing through training multiple models with different values. <br>
-```--dropout_rate```: This parameter affects how fast we lose information we learn. This value is similar to learning rate in that the optimal value needs to be found through trial and error. This value and learning rate have an effect on one another since they both operate on the information learned in training. **A change in learning rate will change the optimal dropout rate.** <br>
-```--max_to_keep```:<br>
-```--n_hidden 2048```:<br>
-```--(train/dev/test)batch_size```:<br>
+```--load_checkpoint_dir```: Specifies the model checkpoint to begin training from.
 
+```--save_checkpoint_dir```: Specifies the model checkpoint to save as. This will create a director if it and save there if it doesn't already exist.
 
+```--epochs```: This is the number of epochs to train for. If 1 epoch is specified, you will see the program output "training: epoch 0". The model at the end of epoch "0" will be saved.
+
+```--learning_rate```: This is how fast the model will explore new values. This can make the model "wrong" more often, but find better information faster. We generally find a value between 0.0001 and 0.0005 works best. This is a parameter we are interested in optimizing through training multiple models with different values.
+
+```--dropout_rate```: This parameter affects how fast we lose information we learn. This value is similar to learning rate in that the optimal value needs to be found through trial and error. This value and learning rate have an effect on one another since they both operate on the information learned in training. **A change in learning rate will change the optimal dropout rate.**
+
+```--max_to_keep```: This will specify how many checkpoints to save in the same "save" checkpoint directory. We keep this value at 1 and manually save each checkpoint using the load and save checkpoint flags. We have not experimented with larger values and how to access individual checkpoints in a checkpoint directory. For future work, we can speed up our training and testing process by specifying a large number to keep and testing each epoch saved in the directory. 
+
+```--(train/dev/test)batch_size```: We used 4 for the training batch size and 2 for the dev batch size. Increasing these values can improve the speed of training. There are two major downsides to using higher values. 1) Increasing these values may cause Object-Out-of-Memory (OOM) program crashes. 2) Your model may also perform poorer if you train with higher values. 
+
+```--n_hidden 2048```: This effects the shape of the DeepSpeech deep learning model. If you change this number when using the DeepSpeech pre-trained model, the program will break.
 
 ## 5. Tune the model
 
