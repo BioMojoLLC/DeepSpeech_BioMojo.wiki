@@ -28,7 +28,12 @@ pip3 install --upgrade -e .
 pip3 install deepspeech-gpu
 cd ..
 ```
-## 3. Tensorflow
+Note: If you get an issue related to issue [#1](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/issues/1) with a "Module not found error: deepspeech_training", then rerun the following command:
+'''bash
+cd Deepspeech
+pip3 install --upgrade -e .
+'''
+
 This will install [this Nvidia maintained version of Tensorflow 1.15.4](https://github.com/NVIDIA/tensorflow#install) that works with CUDA 11 and RTX 30 series graphics cards.
 ```bash
 pip3 install nvidia-pyindex
