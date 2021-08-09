@@ -115,7 +115,7 @@ Test sets are represented by a csv file with:
 3. Transcripts of the audio
 
 We made a script that will cut up a larger set of data into smaller sets and save them. Ask Ryan or Jacob for access to these scripts on the google drive. These scripts can:
-* Remove and return a random selection of files. Specified by a percent from 0-1.
+* Remove and return a random selection of files. Specified as a percent from 0-1.
 * Remove and return all files with an associated set of sentences.
 * Remove and return all files with an associated set of sessions.
 
