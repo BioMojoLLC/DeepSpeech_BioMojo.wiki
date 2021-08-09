@@ -27,11 +27,17 @@ tar xvf audio-0.9.3.tar.gz
 Audio file 2830-3980-0043.wav contains "experience proves this"
 
 ## 4. Run The Model
-Basic template to run Deep Speech:
+Template to run DeepSpeech with just the model:
 ```bash
-deepspeech --model path/to/model --scorer path/to/scorer --audio path to/WAV/file
+deepspeech --model path/to/model --audio path/to/WAV/file
 ```
-Using Default model, scorer, and audio file: 
+
+Template to run DeepSpeech with the model and scorer:
+```bash
+deepspeech --model path/to/model --scorer path/to/scorer --audio path/to/WAV/file
+```
+
+Using the default model, scorer, and audio file: 
 ```bash
 deepspeech --model deepspeech-0.9.3-models.pbmm --scorer deepspeech-0.9.3-models.scorer --audio audio/2830-3980-0043.wav
 ```
