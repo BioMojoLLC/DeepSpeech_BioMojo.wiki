@@ -59,7 +59,7 @@ python -m venv venv-tflite
 source venv-tflite/bin/activate
 ```
 ### Install the dependencies
-When I start running pip commands in the new virtual environment i get an error pictured like the following:![Pip Error](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/images/pip_cache_error.PNG)
+When I start running pip commands in the new virtual environment I get an error pictured like the following:![Pip Error](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/images/pip_cache_error.PNG)
 This issue persists until we run the third command below. The workaround is to use the ```--no-cache-dir``` flag with every pip command
 ```bash
 cd DeepSpeech
