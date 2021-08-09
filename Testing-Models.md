@@ -107,21 +107,19 @@ There is a lot of output that gets spit out from Deepspeech, so lets break it do
 
 Usually when recording the performance of models we only record the average WER displayed in the 3rd line in the above output. This number gives us a quick way to grade models and identify weak points using different tests. 
 
-## Constructing Tests
+## 3. Running Tests
 The purpose of testing ML models is to give the model a dataset **it has never seen before** and evaluate it's performance. We want to gauge whether our model has generalized what it has learned accurately, instead of learning the specific data it was trained with (called overfitting). 
 
 Test sets are just a csv file with paths to audio files (from the csv file), sizes of those files, and transcripts.
 
-We made a few scripts that will cut up a larger set of data into smaller sets and save them. These are located on the Shared DeepSpeech email, ask Ryan or Jacob for access to these scripts. These scripts can:
-
+We made a script that will cut up a larger set of data into smaller sets and save them. Ask Ryan or Jacob for access to these scripts on the google drive. These scripts can:
 * Remove and return a random selection of files. Specified by a percent from 0-1.
 * Remove and return all files with an associated set of sentences.
 * Remove and return all files with an associated set of sessions.
 
-### General Test (Custom)
-🔵 ~6.5 mins of data
+### Custom Tests
 
-We constructed general-test.csv for the purpose of identifying overfitting in our models that we train. We theorized three main ways the model could overfit our data:
+We constructed ```general-test.csv``` for the purpose of identifying overfitting in our models that we train. We theorized three main ways the model could overfit our data:
 * The model could learn the specific voices we used and not generalize to new voices. voices-test.csv was made to identify if this has occurred.
 * The model could learn the specific sentences we used and not generalize to new sentences. sentences-test was made to identify if this has occurred. 
 * The model could learn any of the small amount of data we used. We made random-test.csv to identify general overfitting to our dataset. 
