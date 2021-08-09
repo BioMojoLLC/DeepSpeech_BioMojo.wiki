@@ -128,27 +128,27 @@ We constructed ```general-test.csv``` for the purpose of identifying overfitting
 
 This test set is composed of sentences, voices, and files the model has never seen. This set is extremely small and not a good representation of how well a model will do in the deployment environment. To improve this test, we would need To scale up audio collecting and sentence generating operations significantly. 
 
-### LibriSpeech Test ~54 mins of data
-This test is created as a random selection of 19% of the official LibriSpeech ASR corpus clean test set (librivox-test-clean.csv). This allows the test to run in around 20 minutes in the worst case and yield approximately similar results to the full test set. 
-
-The name of this test file is ```ls-test2.csv``` and is located on the BioMojo Google drive.
-The data needed to run ```ls-test2.csv``` is located in the ```deepspeech_v1:latest``` image on the BioMojo server. 
-
-#### Full dataset
+## LibriSpeech Test 
 The entire LibriSpeech dataset is ~1000 hours long, and was carefully selected from read audio books in the LibriVox project. Due to the high-quality nature of this audio data, it is commonly used as a benchmark for assessing audio models. The [DeepSpeech GitHub documentation](https://github.com/mozilla/DeepSpeech/releases/tag/v0.9.3) cites a 7.06% WER for their default English model on the full LibriSpeech clean test set. 
 
+### Custom Test ~54 mins of data
+This test is created as a random selection of 19% of the official LibriSpeech ASR corpus clean test set (librivox-test-clean.csv). This allows the test to run in around 20 minutes in the worst case and yield approximately similar results to the full test set. 
+
+The name of this test file is ```ls-test2.csv``` and is located on the BioMojo Google drive. The data needed to run ```ls-test2.csv``` is located in the ```deepspeech_v1:latest``` image on the BioMojo server. 
+
+### Download the Full Dataset
 To download the entire dataset, run ```DeepSpeech/bin/import_librivox.py```. Be mindful, this may take a few hours. 
 
 
-### Common Voice Test ~1 hour of data
-
-The name of this test file is ```cv-test.csv``` and is located on the BioMojo Google drive.
-This test is a random 4% selection from the official Common Voice test set (test.csv). This allows the test to run in around 15 minutes in the worst case and yield approximately similar results to the full test set. 
-
+### Common Voice Test 
 [Common Voice](https://commonvoice.mozilla.org/en?gclid=CjwKCAjwlrqHBhByEiwAnLmYUHs5IKGDYW4xuJg-bSzVnGI5ortmoQuDUUfKgwBX3yRPtkzyowL-SxoCMFYQAvD_BwE) is a Mozilla project to collect audio data for training models. This dataset does not include extensive medical terminology, and thus is not good for training in our use case. We can still use this data for testing and checking for regression in our models with general English transcription. Common Voice was made for large scale audio collection. Due to this nature, there is less rigorous validation, more noise, and wider variety within the datasets making this set significantly harder for DeepSpeech models to transcribe. 
 
+### Custom Test ~1 hour of data
+This test is a random 4% selection from the official Common Voice test set (test.csv). This allows the test to run in around 15 minutes in the worst case and yield approximately similar results to the full test set. 
+
+The name of this test file is ```cv-test.csv``` and is located on the BioMojo Google drive. The data needed to run ```cv-test.csv``` is located in the ```deepspeech_v1:latest``` image on the BioMojo server. 
+
+### Download the Full dataset
 You can download the Common Voice datasets [here](https://commonvoice.mozilla.org/en/datasets). To do this from the command line you just need to follow the link, enter an email, click the two checkboxes, and copy the link to the **Download English** button. Paste the link in a text editor and put a "\\" (without the quotation marks) before every "&". Run ```wget "URL" your-Edited-URL``` to download the data. 
 
 The Common Voice data does not come downloaded in a DeepSpeech-recognizable format. You need to run ```python DeepSpeech/bin/import_cv2.py /path/to/cv-corpus``` to reformat the downloaded data. 
-
-The data needed to run ```cv-test.csv``` is located in the ```deepspeech_v1:latest``` image on the BioMojo server. 
