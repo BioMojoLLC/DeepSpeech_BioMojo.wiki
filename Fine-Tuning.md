@@ -58,7 +58,7 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 ### What are the Parameters?
 ```--load_checkpoint_dir```: Specifies the model checkpoint to begin training from.
 
-```--save_checkpoint_dir```: Specifies the model checkpoint to save as. This will create a director if it and save there if it doesn't already exist.
+```--save_checkpoint_dir```: Specifies the model checkpoint to save as. This will create a directory if it doesn't already exist.
 
 ```--epochs```: This is the number of epochs to train for. If 1 epoch is specified, you will see the program output "training: epoch 0". The model at the end of epoch "0" will be saved.
 
