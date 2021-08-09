@@ -99,6 +99,8 @@ python3 util/taskcluster.py --source tensorflow --artifact convert_graphdef_memm
 ```
 
 ## TfLite export 
+This requires you are using a TFLite virtual environment. Ensure that you have set up and activated a virtual environment for TFLite. Steps on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page.
+
 To export your model for tflite, you only need to add the flag to DeepSpeech
 ```bash
 python3 DeepSpeech.py --load_checkpoint_dir fine_tuning_checkpoints --export_tflite --export_dir exports
