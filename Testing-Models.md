@@ -2,7 +2,7 @@
 Make sure to follow the steps outlined in [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) to get your environment set up to run DeepSpeech
  
 ## 2. Running a Test
-The act of actually running a test is very simple. Just specify the test file, checkpoint directory, and any scorer you wish to include in the test (optional). 
+The act of actually running a test is very simple. Just specify the test file, checkpoint directory, and any (optional) scorer you wish to include in the test. 
 
 ```bash 
 python -u Deepspeech.py --test_files /path/to/test.csv --load_checkpoint_dir /path/to/checkpoint/ --scorer /path/to/scorer.scorer
