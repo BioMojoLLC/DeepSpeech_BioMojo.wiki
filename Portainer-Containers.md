@@ -14,7 +14,7 @@ The server has a public IP address that is accessible by anyone with an internet
 2. Click on **digits-379474947-0** or any of the containers we made.
 3. At the top of the page, click **Duplicate/Edit**.
 4. Change the name of the Container to something unique.
-5. You can change the image tag to "deepspeech_v1:latest" to access training data from Summer 2021.
+5. You can change the image tag to "deepspeech_v1:latest" to access training data and a fully set up virtual environment from Summer 2021.
 6. Under **Network ports configuration**, change the the host and container ports to a port that is not in use by another container.
 7. Under **Actions**, click **Deploy the container**.
 8. Assuming no errors occur, your container should deploy successfully.
