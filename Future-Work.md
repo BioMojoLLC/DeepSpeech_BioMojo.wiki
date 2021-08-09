@@ -1,5 +1,6 @@
 # Research
 Synthetic data proof of concept
+
 ✔ Comparing Learning rate
 * Comparing Learning “scale”
 Pinpointing data requirements
