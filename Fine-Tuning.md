@@ -1,19 +1,10 @@
 # Overview 
-This documentation shows how to tune a pre-trained modelusing deepspeech. 
+This documentation shows how to tune a pre-trained modelusing deepspeech. Then we explain how t =o export a model for transcription.
 
 ## 1. Virtual Environment Setup
 If you have not already, make sure you follow the steps provided on the [Virtual Environment Setup](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Virtual-Environment-Setup) page.
 
 ## 2. Tuning Data and Scripts
-
-Script setup. Assumes you have cloned the DeepSpeech_BioMojo github outside of the DeepSpeech directory
-```bash
-mkdir DeepSpeech/data/bm_test
-cp DeepSpeech_BioMojo/scripts/tuning.sh DeepSpeech/bin
-chmod u+x DeepSpeech/bin/tuning.sh
-cat DeepSpeech/bin/tuning.sh
-```
-
 Load the audio files from the Google Drive.<br>
 First, run the Zip_Database script in the Shared Drive. This will create a zip file called database.zip in the drive.<br>
 Then, in your container on the server, cd into /workspace, then run
@@ -26,18 +17,18 @@ mv Database/* DeepSpeech/data/bm_test
 ```
 ** If you are loading audio from Google Drive, make sure you have emptied the bm_test directory first.
 
-## 3. Model and Scorer
-You can use any .pbmm (model) or .scorer (scorer) you wish. These are just the default files. 
-
-cd into /workspace
-```bash 
-cd DeepSpeech
-wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.pbmm
-wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-models.scorer
+Script setup. Assumes you have cloned the DeepSpeech_BioMojo github outside of the DeepSpeech directory
+```bash
+mkdir DeepSpeech/data/bm_test
+cp DeepSpeech_BioMojo/scripts/tuning.sh DeepSpeech/bin
+chmod u+x DeepSpeech/bin/tuning.sh
+cat DeepSpeech/bin/tuning.sh
 ```
 
-## 4. Checkpoint Data
-
+## 3. Checkpoint Data
+We used the load_checkpoints directory to always hold the default model checkpoint data. 
+We then export any .pbmm or .tflite model to the exports directory
+Any fine tuning we complete can save to fine_tuning_checkpoints
 Set up the directories in /DeepSpeech
 ```bash 
 mkdir load_checkpoints
