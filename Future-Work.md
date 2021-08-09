@@ -2,10 +2,10 @@
 Synthetic data proof of concept
 
 ✔ Comparing Learning rate
-* Comparing Learning “scale”
+☐ Comparing Learning “scale”
 Pinpointing data requirements
-* Real
-* Synthetic
+☐ Real
+☐ Synthetic
 
 # Development
 * Automating the process through the API
