@@ -72,7 +72,7 @@ This section does not need to be edited. This section imports the entire databas
 The second block defines functions that slice data out of a data frame based on the defined logic, and return the sliced out data. The most useful of these is remove_random_percent(). This function removes a random percent (represented as a value 0-1) from the DataFrame parameter, and returns the removed values as a DataFrame.
  
 #### 3. Data Splitting Logic
-This is where the fun stuff happens. In this section you separate the DataBase into train, dev, and test sets using your _best_ Data Science skills. You can learn more about the way I split our custom DataSets in the document {**INSERT DOC NAME**}. 
+This is where the fun stuff happens. In this section you separate the DataBase into train, dev, and test sets using your _best_ Data Science skills. You can learn more about the way I split our custom data sets in the document {**INSERT DOC NAME**}. 
 
 #### 4. Reformatting/ Validating Sets
 This section reformats the train/dev/test sets into a format ready for DeepSpeech. It also checks to ensure that you didn't mess up and lose any data while splitting.
