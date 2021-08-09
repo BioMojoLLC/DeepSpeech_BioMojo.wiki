@@ -76,6 +76,7 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 ```bm_dir="./data/bm_test"```: This variable gets passed into the DeepSpeech training command. This specifies the directory of the .wav and csv files relative to the DeepSpeech directory. 
 
 ```train_csv="${bm_dir}/general-train.csv"```: This variable specifies csv file representing the training data.
+
 ```dev_csv="${bm_dir}/general-dev.csv"```: Similar to train_csv, this specifies the csv file for validation during training.
 ## 5. Tune the model
 
