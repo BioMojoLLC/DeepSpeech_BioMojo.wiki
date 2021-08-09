@@ -51,8 +51,6 @@ rm -r deepspeech-0.9.3-checkpoint.tar.gz
 ```
 ## 4. Modifying the Tuning Script
 
-### Script lines
-```export CUDA_VISIBLE_DEVICES=0```
 
 This section is dedicated to discussing how to utilize the fine tuning script located [here](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/blob/main/scripts/tuning.sh). 
 ### What are the Parameters?
@@ -71,6 +69,9 @@ This section is dedicated to discussing how to utilize the fine tuning script lo
 ```--(train/dev/test)batch_size```: We used 4 for the training batch size and 2 for the dev batch size. Increasing these values can improve the speed of training. There are two major downsides to using higher values. 1) Increasing these values may cause Object-Out-of-Memory (OOM) program crashes. 2) Your model may also perform poorer if you train with higher values. 
 
 ```--n_hidden 2048```: This effects the shape of the DeepSpeech deep learning model. If you change this number when using the DeepSpeech pre-trained model, the program will break.
+
+### Other parts of the script
+```export CUDA_VISIBLE_DEVICES=0```: You can only train deepspeech with **one** GPU (unsure why). You can either use GPU 0 or 1 if you have two GPUS. This is useful for sharing server resources with other coworkers, or if possible, running multiple (2) training/testing processes at once. 
 
 ## 5. Tune the model
 
