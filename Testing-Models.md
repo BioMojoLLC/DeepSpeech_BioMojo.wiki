@@ -108,14 +108,15 @@ There is a lot of output that gets spit out from Deepspeech, so lets break it do
 Usually when recording the performance of models we only record the average WER displayed in the 3rd line in the above output. This number gives us a quick way to grade models and identify weak points using different tests. 
 
 ## Constructing Tests
-The purpose of testing ML models is to give the model a dataset **it has never seen before** and evaluate it's performance. We want to gauge whether our model has generalized what it has learned accurately, instead of learning the specific data it was trained with (overfitting). 
+The purpose of testing ML models is to give the model a dataset **it has never seen before** and evaluate it's performance. We want to gauge whether our model has generalized what it has learned accurately, instead of learning the specific data it was trained with (called overfitting). 
 
 Test sets are just a csv file with paths to audio files (from the csv file), sizes of those files, and transcripts.
 
 We made a few scripts that will cut up a larger set of data into smaller sets and save them. These are located on the Shared DeepSpeech email, ask Ryan or Jacob for access to these scripts. These scripts can:
-* Remove all files with an associated set of sentences
-* Remove all files with an associated set of sessions
-* Remove a specified percent of files from a set, selected at random.
+
+* Remove and return a random selection of files. Specified by a percent from 0-1.
+* Remove and return all files with an associated set of sentences.
+* Remove and return all files with an associated set of sessions.
 
 ### General Test (Custom)
 🔵 ~6.5 mins of data
@@ -139,10 +140,12 @@ You can download the Common Voice datasets [here](https://commonvoice.mozilla.or
 The Common Voice data does not come downloaded in a DeepSpeech-recognizable format. You need to run ```python DeepSpeech/bin/import_cv2.py /path/to/cv-corpus``` to reformat the downloaded data. 
 
 ### LibriSpeech Test
-🔵 ~1 hour of data
+🔵 ~54 mins of data
 
+The name of this test file is ```ls-test2.csv``` and is located on the BioMojo Google drive.
 This test is created as a random selection of 19% of the official LibriSpeech ASR corpus clean test set (librivox-test-clean.csv). 
 
-The entire LibriSpeech dataset is ~1000 hours long, and was carefully selected from read audio books in the LibriVox project. Due to the high-quality audio nature of this data, it is commonly used as a benchmark for assessing audio models. The [DeepSpeech GitHub documentation](https://github.com/mozilla/DeepSpeech/releases/tag/v0.9.3) cites a 7.06% WER for their default English model on the full LibriSpeech clean test set. 
+The entire LibriSpeech dataset is ~1000 hours long, and was carefully selected from read audio books in the LibriVox project. Due to the high-quality nature of this audio data, it is commonly used as a benchmark for assessing audio models. The [DeepSpeech GitHub documentation](https://github.com/mozilla/DeepSpeech/releases/tag/v0.9.3) cites a 7.06% WER for their default English model on the full LibriSpeech clean test set. 
 
-To download this dataset, just run ```DeepSpeech/bin/import_librivox.py```. Be mindful, this may take a few hours. 
+To download the entire dataset, run ```DeepSpeech/bin/import_librivox.py```. Be mindful, this may take a few hours. 
+The data needed to run ```ls-test2.csv``` is located in the ```deepspeech_v1:latest``` image on the BioMojo server. 
