@@ -6,4 +6,3 @@
 - [Custom Scorers](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Custom-Scorers)
 - [Testing Models](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Testing-Models)
 - [Custom Data Collecting](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Custom-Data-Collecting)
-- [Future Work](https://github.com/BioMojoLLC/DeepSpeech_BioMojo/wiki/Future-Work)
