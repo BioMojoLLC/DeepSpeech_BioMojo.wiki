@@ -3,7 +3,7 @@
 
 ✔ Comparing Learning rate
 
-☐ Comparing Learning “scale”
+☐  Comparing Learning “scale”
 
 ### Pinpointing data requirements
 
