@@ -1,7 +1,7 @@
 # Data Wrangling Overview
 Once you have collected a sufficient amount of data, you can split it into Train/Dev/Test splits. Also known as the Train/Validation/Test sets. In training, you need to have a set of data to train with, a set to "tune" training hyperparameters, and a set to test the final trained model. To eliminate bias, the validation and test sets should be composed of data the model has never seen before. 
 
-The general strategy behind data splitting is to use most of your data for training. You don’t need much for the dev and test sets. A common ratio for the sets is a 80- 10-10(%), train-dev-test split. Some do maybe a 70-15-15 split. This is up to your discretion, but you want to have as much data to train on as possible, while also being able to have an accurate test and validation set.
+The general strategy behind data splitting is to use most of your data for training. You don’t need much for the dev and test sets. A common ratio for the sets is a 80-10-10(%), train-dev-test split. Some do maybe a 70-15-15 split. This is up to your discretion, but you want to have as much data to train on as possible, while also being able to have an accurate test and validation set.
 
 # How do you do it?
 In the shared drive, there is a script called Data_Wrangling.ipynb. This script cuts up our small dataset based on the immediate state of the database. To gain access to this script, ask Jacob or Ryan. 
