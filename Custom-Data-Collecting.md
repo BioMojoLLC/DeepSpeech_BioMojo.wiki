@@ -42,7 +42,7 @@ If any are not at a Project Rate of 16000 Hz, change the Project Rate in the bot
 To export your changes to a batch of files, click **File** -> **Export** -> **Export Multiple** and select the folder to save to. Re-upload the files to the correct Google Drive folder. 
 
 ### 4. Finish Sessions
-Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. There are another three variable you need to change:
+Once you have validated the data, you can use the FinishSessions.ipynb script to close a session out. There are another three variables you need to change:
 
 ```session_id```: The ID of the session to collect
 ```is_synthetic```: If the session was a synthetic session, flip this to ```True```. This will mark the folder in the archive as synthetic.
@@ -56,24 +56,3 @@ If **any** of the following errors exist, the script will do nothing:
 * Files already exist in the Database directory. 
 
 Once the script is finished running, check the **Archive** folder to ensure the session was moved and named correctly. If you see the session there, then everything went smoothly and there were no errors. Otherwise, check the script's output and correct any errors found. 
-
-### 5. Split Data
-Once you have collected a sufficient amount of data, you can split it into Train/Dev/Test splits. In training, you need to have a set of data to train against, a set to "tune" training hyperparameters, and a set to test the final trained model. To eliminate bias, the validation and test sets should be composed of data the model has never seen before. 
-
-In the shared drive, there is a script called DataWrangling.ipynb. This script cuts up our small dataset based on the immediate state of the database. To gain access to this script, ask Jacob or Ryan. 
-
-There are five main code blocks of interest:
-#### 1. Database Importing
-This section does not need to be edited. This section imports the entire database into an easy format to work with. Using the session ID and recording number (tuple) as a pandas DataFrame MultiIndex.
-
-#### 2. Splitting Functions
-The second block defines functions that slice data out of a data frame based on the defined logic, and return the sliced out data. The most useful of these is remove_random_percent(). This function removes a random percent (represented as a value 0-1) from the DataFrame parameter, and returns the removed values as a DataFrame.
- 
-#### 3. Data Splitting Logic
-This is where the fun stuff happens. In this section you separate the DataBase into train, dev, and test sets using your _best_ Data Science skills. You can learn more about the way I split our custom data sets in the document {**INSERT DOC NAME**}. 
-
-#### 4. Reformatting/ Validating Sets
-This section reformats the train/dev/test sets into a format ready for DeepSpeech. It also checks to ensure that you didn't mess up and lose any data while splitting.
-
-#### 5. Saving Data
-**This section is sensitive.** You need to make sure you have this commented out when developing the datasets. You do not want to accidentally overwrite any prior splits. When you are ready, rename the files in this section and save your datasets. 
