@@ -5,7 +5,7 @@ This is a Quick Guide providing a list of steps to get started working in a Cont
 ## 1. Connect to the Server
 The server has a public IP address that is accessible by anyone with an internet connection. All a person has to do to access the server's GUI is plug in the address and port to connect to. 
 
-* In your browser, enter the following address: [removed]
+* In your browser, enter the following address: [removed, check the drive documentation]
 * You will then see the login screen. Enter the login information and proceed
 * You will then see the working group called local, click that to enter. You are now ready to set up your own container environment
 
